@@ -41,27 +41,27 @@
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.7",
-      "buildCode": 9,
+      "version": "0.1.8",
+      "buildCode": 10,
       "channel": "github",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.7",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.7/Burym-Organization-0.1.7.apk",
-      "sha256": "52c115e35d115d5ffe3d99ac696ec380aed9c3935c76a78a88571d3eac0fbde7",
-      "notes": "Картка замовлення як в Абіссинці, редагування чернеток, модальне «Більше» і статус активної ліцензії; збережіть резерв."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.8",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.8/Burym-Organization-0.1.8.apk",
+      "sha256": "93b2f0a3fac632916ed375e62e177edf8de053e369329b1281904b4514cb3178",
+      "notes": "П’ять мов, авто/ручне перемикання, спільна карта OSM з фільтрами та окремою згодою на підкладку збережених об’єктів. Збережіть резерв."
     },
     {
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.7",
-      "buildCode": 9,
+      "version": "0.1.8",
+      "buildCode": 10,
       "channel": "pwa",
       "platform": "windows-office",
       "origin": "http://127.0.0.1:8080",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.7",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.7/Burym-Organization-Office-0.1.7.zip",
-      "sha256": "ddc95e1bcf26a352ce85dc354c7bee528350cacd8e552b2725b6be515256c18f",
-      "notes": "Оновлена картка та модальне меню. Збережіть роботу й резерв, закрийте попередній лаунчер та запустіть новий у тому самому профілі."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.8",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.8/Burym-Organization-Office-0.1.8.zip",
+      "sha256": "636657631ce16f1ef8dda5a3a0ac9a9c34ad480aa5da4fa3e762303c6c3b2a82",
+      "notes": "П’ять мов офісної PWA та спільна карта OSM. Збережіть роботу й резерв, закрийте попередній лаунчер і запустіть новий у тому самому профілі."
     }
   ],
   "selfHostedArchives": [
