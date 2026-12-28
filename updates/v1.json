@@ -3,14 +3,14 @@
   "releases": [
     {
       "packageId": "com.burymo.abyssinka",
-      "notes": "Додано перевірку нових версій у налаштуваннях. Попередній реліз; перед оновленням збережіть резервну копію. Фізичне Android-оновлення ще не перевірено.",
-      "buildCode": 75,
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.8-75/Burym-Abyssinka-1.0.8-75.apk",
+      "notes": "Єдина адресна форма, країна профілю/код телефону, локальні підказки й явний пошук точки/GPS. Перед оновленням збережіть резерв. Вхід Google з явною прив’язкою локальної картки, без автоматичного перенесення даних. Єдина перевірка оновлень зі статусом і закриттям.",
+      "buildCode": 76,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.9-76/Burym-Abyssinka-1.0.9-76.apk",
       "productId": "BR-001",
       "track": "prerelease",
-      "version": "1.0.8",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.8-75",
-      "sha256": "1d8f056c2685be570c3b3840fb7fffb5e9e2b0f4b0ae3aee9e852c51d583a610",
+      "version": "1.0.9",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.9-76",
+      "sha256": "67125fe775f28de16be853744507ccf2fccee64d8bbf3a34e79bbce676a1b0b5",
       "channel": "github"
     },
     {
@@ -27,41 +27,41 @@
     },
     {
       "packageId": "com.burymo.standard",
-      "notes": "Додано перевірку нових версій у налаштуваннях. Попередній реліз; перед оновленням збережіть резервну копію. Фізичне Android-оновлення ще не перевірено.",
-      "buildCode": 11,
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.10-11/Burymo-Typova-0.1.10-11.apk",
+      "notes": "Єдина адресна форма, країна профілю/код телефону, локальні підказки й явний пошук точки/GPS. Перед оновленням збережіть резерв. Вхід Google з явною прив’язкою локальної картки, без автоматичного перенесення даних. Єдина перевірка оновлень зі статусом і закриттям.",
+      "buildCode": 12,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.11-12/Burym-Typova-0.1.11-12.apk",
       "productId": "BR-002",
       "track": "prerelease",
-      "version": "0.1.10",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.10-11",
-      "sha256": "c28121aeaada274de511a22d6826d9bf413f776f842e3f5d1e54dcda48007f53",
+      "version": "0.1.11",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.11-12",
+      "sha256": "8f7768b31ee9791851d4bdb079ea900c7e106d6d994cb28bf890677b5f2807eb",
       "channel": "github"
     },
     {
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.8",
-      "buildCode": 10,
+      "version": "0.1.9",
+      "buildCode": 11,
       "channel": "github",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.8",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.8/Burym-Organization-0.1.8.apk",
-      "sha256": "93b2f0a3fac632916ed375e62e177edf8de053e369329b1281904b4514cb3178",
-      "notes": "П’ять мов, авто/ручне перемикання, спільна карта OSM з фільтрами та окремою згодою на підкладку збережених об’єктів. Збережіть резерв."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.9",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.9/Burym-Organization-0.1.9.apk",
+      "sha256": "e5939a09a2217ee648186341704ee0f624b27b6135f69b24bf98a8085f899f25",
+      "notes": "Єдиний стиль карток, країна профілю/телефон, одна адреса, явний пошук точки, GPS та проєкти документів. Збережіть резерв. Вхід Google з явною локальною прив’язкою, Назад і видалення чернетки. Окремі екрани та одна перевірка оновлень."
     },
     {
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.8",
-      "buildCode": 10,
+      "version": "0.1.9",
+      "buildCode": 11,
       "channel": "pwa",
       "platform": "windows-office",
       "origin": "http://127.0.0.1:8080",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.8",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.8/Burym-Organization-Office-0.1.8.zip",
-      "sha256": "636657631ce16f1ef8dda5a3a0ac9a9c34ad480aa5da4fa3e762303c6c3b2a82",
-      "notes": "П’ять мов офісної PWA та спільна карта OSM. Збережіть роботу й резерв, закрийте попередній лаунчер і запустіть новий у тому самому профілі."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.9",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.9/Burym-Organization-Office-0.1.9.zip",
+      "sha256": "2f4214bd3743230c1b7f3c2de93fccc251f9c984a4ae891191c18414288614d7",
+      "notes": "Єдиний стиль карток, країна профілю/телефон, одна адреса, явний пошук точки, GPS та проєкти документів. Збережіть резерв. Окремі пункти меню та локальні документи, без Google-входу. Окремі екрани та одна перевірка оновлень."
     }
   ],
   "selfHostedArchives": [
