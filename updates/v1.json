@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "packageId": "com.burymo.abyssinka",
+      "notes": "Додано перевірку нових версій у налаштуваннях. Попередній реліз; перед оновленням збережіть резервну копію. Фізичне Android-оновлення ще не перевірено.",
+      "buildCode": 75,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.8-75/Burym-Abyssinka-1.0.8-75.apk",
+      "productId": "BR-001",
+      "track": "prerelease",
+      "version": "1.0.8",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.8-75",
+      "sha256": "1d8f056c2685be570c3b3840fb7fffb5e9e2b0f4b0ae3aee9e852c51d583a610",
+      "channel": "github"
+    },
+    {
+      "packageId": "com.burymo.abyssinka",
+      "notes": "Опублікований випуск GitHub",
+      "buildCode": 70,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.3-70/Burym-Abyssinka-1.0.3-70.apk",
+      "productId": "BR-001",
+      "track": "stable",
+      "version": "1.0.3",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.3-70",
+      "sha256": "74abb58db45f5629d58aec3a1341778a1a10557dc35b60100671655d8851279f",
+      "channel": "github"
+    },
+    {
+      "packageId": "com.burymo.standard",
+      "notes": "Додано перевірку нових версій у налаштуваннях. Попередній реліз; перед оновленням збережіть резервну копію. Фізичне Android-оновлення ще не перевірено.",
+      "buildCode": 11,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.10-11/Burymo-Typova-0.1.10-11.apk",
+      "productId": "BR-002",
+      "track": "prerelease",
+      "version": "0.1.10",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.10-11",
+      "sha256": "c28121aeaada274de511a22d6826d9bf413f776f842e3f5d1e54dcda48007f53",
+      "channel": "github"
+    }
+  ],
+  "selfHostedArchives": [
+    {
+      "productId": "BR-005",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-v0.1.5-rc.1/Burym-Organization-0.1.5-rc.1-PWA.zip",
+      "version": "0.1.5-rc.1",
+      "sha256": "39e751be121987b73171b25f78bf3be6514ef79a96eee4347ef0e71d2afec767"
+    },
+    {
+      "productId": "BR-005",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-v0.1.5-rc.1/Burym-Organization-0.1.5-rc.1-selfhost.zip",
+      "version": "0.1.5-rc.1",
+      "sha256": "7ce080ac2794a90ca76b467cf3a3715b44fbf53f47b71244477b0761f9ce8136"
+    }
+  ]
+}
