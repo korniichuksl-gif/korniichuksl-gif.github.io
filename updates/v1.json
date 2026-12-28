@@ -36,6 +36,32 @@
       "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.10-11",
       "sha256": "c28121aeaada274de511a22d6826d9bf413f776f842e3f5d1e54dcda48007f53",
       "channel": "github"
+    },
+    {
+      "packageId": "com.burymo.organization",
+      "productId": "BR-005",
+      "track": "prerelease",
+      "version": "0.1.6",
+      "buildCode": 8,
+      "channel": "github",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.6",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.6/Burym-Organization-0.1.6.apk",
+      "sha256": "7d37d33da055c0a05829220edc2529b7ace92ef83831df816b94ee45fc1b8121",
+      "notes": "Підписана ліцензія JSON або BURYM-LIC3, локальні чернетки та окреме додавання бригад. Збережіть резерв перед оновленням."
+    },
+    {
+      "packageId": "com.burymo.organization",
+      "productId": "BR-005",
+      "track": "prerelease",
+      "version": "0.1.6",
+      "buildCode": 8,
+      "channel": "pwa",
+      "platform": "windows-office",
+      "origin": "http://127.0.0.1:8080",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.6",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.6/Burym-Organization-Office-0.1.6.zip",
+      "sha256": "02d4c90f41923b6908c73d7f22ae50e99039ad37f710bc05dabbec40a3f1161c",
+      "notes": "Офісний ZIP: розпакуйте та запустіть новий лаунчер в тому самому профілі. Збережіть роботу й резерв."
     }
   ],
   "selfHostedArchives": [

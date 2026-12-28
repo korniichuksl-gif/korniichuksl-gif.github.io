@@ -3,7 +3,7 @@ const locale=document.documentElement.lang,number=new Intl.NumberFormat(locale),
 const cards={
  abyssinka:/^Burym-Abyssinka-.*\.apk$/i,
  typova:/^Burymo-Typova-.*\.apk$/i,
- organization:/^Burym-Organization-.*(?:-(?:PWA|selfhost)\.zip|\.apk)$/i,
+ organization:/^Burym-Organization-(?:Office-\d+\.\d+\.\d+\.zip|.*(?:-(?:PWA|selfhost)\.zip|\.apk))$/i,
  useranenji:/^UserAnenjiSolarMonitor-(?:Setup-.*\.exe|TV-.*\.apk)$/i
 };
 const TTL=300000,MAX_PAGES=3;
