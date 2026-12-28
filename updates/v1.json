@@ -3,14 +3,14 @@
   "releases": [
     {
       "packageId": "com.burymo.abyssinka",
-      "notes": "Контрольований центр сервісів, явний підписаний вихід/відкликання бригади, збереження локальних записів. Microsoft/OneDrive не налаштовані. Резерв перед оновленням.",
-      "buildCode": 77,
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.10-77/Burym-Abyssinka-1.0.10-77.apk",
+      "notes": "Окремий розділ Зв’язок, єдиний контактний діалог, підтверджені локальні QR-контакти; фізичний запуск месенджерів ще не перевірено. Резерв перед оновленням.",
+      "buildCode": 78,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.11-78/Burym-Abyssinka-1.0.11-78.apk",
       "productId": "BR-001",
       "track": "prerelease",
-      "version": "1.0.10",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.10-77",
-      "sha256": "de3d98498d9fafb7f55a6551f4e36e53df8d98cb039b29b03864b4e3c8602d1c",
+      "version": "1.0.11",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.11-78",
+      "sha256": "03e20974e3847c0f70dc76863a4e0da63767f3e7fa797d31b7a029f2ee780f21",
       "channel": "github"
     },
     {
@@ -27,41 +27,41 @@
     },
     {
       "packageId": "com.burymo.standard",
-      "notes": "Контрольований центр сервісів, явний підписаний вихід/відкликання бригади, збереження локальних записів. Microsoft/OneDrive не налаштовані. Резерв перед оновленням.",
-      "buildCode": 13,
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.12-13/Burym-Typova-0.1.12-13.apk",
+      "notes": "Окремий розділ Зв’язок, єдиний контактний діалог, підтверджені локальні QR-контакти; фізичний запуск месенджерів ще не перевірено. Резерв перед оновленням.",
+      "buildCode": 14,
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.13-14/Burym-Typova-0.1.13-14.apk",
       "productId": "BR-002",
       "track": "prerelease",
-      "version": "0.1.12",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.12-13",
-      "sha256": "4689940857c86adfac4e02088706d17234188f840ffd491b782246b06be1d16a",
+      "version": "0.1.13",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.13-14",
+      "sha256": "abe60c673c4789caf26339833d267aa211d24dd47a85db6b791cec7912294daf",
       "channel": "github"
     },
     {
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.10",
-      "buildCode": 12,
+      "version": "0.1.11",
+      "buildCode": 13,
       "channel": "github",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.10",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.10/Burym-Organization-0.1.10.apk",
-      "sha256": "a66faf4afe525dfbce905e0e785c31167a2b6db05388b3f7b81f55defb8e0de9",
-      "notes": "Реєстр постачальників, контрольовані сервіси, підписаний вихід/архівування бригад і перевірки резерву. Microsoft/OneDrive не налаштовані. Резерв перед оновленням."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.11",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.11/Burym-Organization-0.1.11.apk",
+      "sha256": "96f9f0bf987f948871eab60ae9a3e73f7a43cb7b54257a75ea4cfeab577e1943",
+      "notes": "Зв’язок із замовником, постачальником, бригадою; підтверджені локальні QR-контакти. Віддалена синхронізація та вбудований чат не включені. Резерв перед оновленням."
     },
     {
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.10",
-      "buildCode": 12,
+      "version": "0.1.11",
+      "buildCode": 13,
       "channel": "pwa",
       "platform": "windows-office",
       "origin": "http://127.0.0.1:8080",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.10",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.10/Burym-Organization-Office-0.1.10.zip",
-      "sha256": "0727393384ace58b06f30b717c36a0cd845047baef2f64bc60377445e892ba59",
-      "notes": "Реєстр постачальників, контрольовані сервіси, підписаний вихід/архівування бригад і перевірки резерву. Microsoft/OneDrive не налаштовані. Резерв перед оновленням."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.11",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.11/Burym-Organization-Office-0.1.11.zip",
+      "sha256": "c9493f41a8e7c1fb77fd17595000562e3b591faeb58cb116ecbfd4568d64efcf",
+      "notes": "Зв’язок із замовником, постачальником, бригадою; підтверджені локальні QR-контакти. Віддалена синхронізація та вбудований чат не включені. Резерв перед оновленням."
     }
   ],
   "selfHostedArchives": [
