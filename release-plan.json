@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "plans": [
+    {
+      "cardId": "organization",
+      "enabled": true,
+      "date": "2026-12-28",
+      "targets": [
+        {
+          "productId": "BR-005",
+          "channel": "github",
+          "buildCode": 13
+        },
+        {
+          "productId": "BR-005",
+          "channel": "pwa",
+          "buildCode": 13
+        }
+      ]
+    }
+  ]
+}
