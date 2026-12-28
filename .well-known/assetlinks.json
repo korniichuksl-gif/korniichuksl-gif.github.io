@@ -1,0 +1,38 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.burymo.abyssinka",
+      "sha256_cert_fingerprints": [
+        "20:03:FA:33:57:34:8F:DC:E6:80:6C:91:26:47:B7:83:F5:BC:C5:F9:EE:F1:71:32:DD:A5:AC:A9:81:F2:7E:EE"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.burymo.standard",
+      "sha256_cert_fingerprints": [
+        "BD:4A:F3:59:43:33:29:E4:84:18:C5:F5:DC:6B:8D:DC:27:15:05:D9:3D:0C:4A:42:94:A5:AE:40:6B:C0:17:3A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.burymo.organization",
+      "sha256_cert_fingerprints": [
+        "BB:99:F4:25:2C:80:01:48:DE:36:7A:24:B2:0E:3E:BC:1A:B3:B0:04:24:36:6A:CD:E7:0A:F2:37:3B:32:85:14"
+      ]
+    }
+  }
+]
