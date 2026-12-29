@@ -1,0 +1,1121 @@
+{
+  "schema": 1,
+  "principle": "catalog visual topology only; runtime connection is not asserted",
+  "cards": [
+    {
+      "id": "organization",
+      "series": "burym",
+      "status": "published",
+      "socket": {
+        "parentId": null,
+        "slot": "hub",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/organization.png",
+      "localized": {
+        "uk": {
+          "title": "Бурим: Організація",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#organization",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/organization/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.12/Burym-Organization-0.1.12.apk",
+              "label": "Завантажити / Оновити Android 0.1.12 (.apk)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.12/Burym-Organization-Office-0.1.12.zip",
+              "label": "Завантажити / Оновити настільну PWA 0.1.12 (.zip)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "Burym: Organizacja",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#organization",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/organization/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.12/Burym-Organization-0.1.12.apk",
+              "label": "Pobierz / Aktualizuj Android 0.1.12 (.apk)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.12/Burym-Organization-Office-0.1.12.zip",
+              "label": "Pobierz / Aktualizuj PWA na komputer 0.1.12 (.zip)"
+            }
+          ]
+        },
+        "en": {
+          "title": "Burym: Organization",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#organization",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/organization/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.12/Burym-Organization-0.1.12.apk",
+              "label": "Download / Update Android 0.1.12 (.apk)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.12/Burym-Organization-Office-0.1.12.zip",
+              "label": "Download / Update Desktop PWA 0.1.12 (.zip)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Бурим: Организация",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#organization",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/organization/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.12/Burym-Organization-0.1.12.apk",
+              "label": "Скачать / Обновить Android 0.1.12 (.apk)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.12/Burym-Organization-Office-0.1.12.zip",
+              "label": "Скачать / Обновить настольную PWA 0.1.12 (.zip)"
+            }
+          ]
+        },
+        "be": {
+          "title": "Бурым: Арганізацыя",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#organization",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/organization/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.12/Burym-Organization-0.1.12.apk",
+              "label": "Спампаваць / Абнавіць Android 0.1.12 (.apk)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.12/Burym-Organization-Office-0.1.12.zip",
+              "label": "Спампаваць / Абнавіць настольную PWA 0.1.12 (.zip)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "abyssinka",
+      "series": "burym",
+      "status": "published",
+      "socket": {
+        "parentId": "organization",
+        "slot": "field",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/abyssinka.png",
+      "localized": {
+        "uk": {
+          "title": "Бурим: Абіссинка",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#abyssinka",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/abyssinka/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.12-79/Burym-Abyssinka-1.0.12-79.apk",
+              "label": "Завантажити / Оновити 1.0.12 (APK)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "Burym: Abisynka",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#abyssinka",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/abyssinka/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.12-79/Burym-Abyssinka-1.0.12-79.apk",
+              "label": "Pobierz / Aktualizuj 1.0.12 (APK)"
+            }
+          ]
+        },
+        "en": {
+          "title": "Burym: Abyssinka",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#abyssinka",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/abyssinka/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.12-79/Burym-Abyssinka-1.0.12-79.apk",
+              "label": "Download / Update 1.0.12 (APK)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Бурим: Абиссинка",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#abyssinka",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/abyssinka/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.12-79/Burym-Abyssinka-1.0.12-79.apk",
+              "label": "Скачать / Обновить 1.0.12 (APK)"
+            }
+          ]
+        },
+        "be": {
+          "title": "Бурым: Абісінка",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#abyssinka",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/abyssinka/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.12-79/Burym-Abyssinka-1.0.12-79.apk",
+              "label": "Спампаваць / Абнавіць 1.0.12 (APK)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "typova",
+      "series": "burym",
+      "status": "published",
+      "socket": {
+        "parentId": "organization",
+        "slot": "field",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/typova.png",
+      "localized": {
+        "uk": {
+          "title": "Бурим: Типова свердловина",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#typova",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/typova/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.14-15/Burym-Typova-0.1.14-15.apk",
+              "label": "Завантажити / Оновити 0.1.14 (APK)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "Burym: Studnia głębinowa",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#typova",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/typova/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.14-15/Burym-Typova-0.1.14-15.apk",
+              "label": "Pobierz / Aktualizuj 0.1.14 (APK)"
+            }
+          ]
+        },
+        "en": {
+          "title": "Burym: Standard Well",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#typova",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/typova/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.14-15/Burym-Typova-0.1.14-15.apk",
+              "label": "Download / Update 0.1.14 (APK)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Бурим: Типовая скважина",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#typova",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/typova/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.14-15/Burym-Typova-0.1.14-15.apk",
+              "label": "Скачать / Обновить 0.1.14 (APK)"
+            }
+          ]
+        },
+        "be": {
+          "title": "Бурым: Тыпавая свідравіна",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#typova",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/typova/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.14-15/Burym-Typova-0.1.14-15.apk",
+              "label": "Спампаваць / Абнавіць 0.1.14 (APK)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "well",
+      "series": "burym",
+      "status": "published",
+      "socket": {
+        "parentId": "organization",
+        "slot": "field",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/well.png",
+      "localized": {
+        "uk": {
+          "title": "Бурим: Колодязь",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#well",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/well/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/well-v0.1.0-5/Burym-Well-0.1.0-code5.apk",
+              "label": "Завантажити / Оновити 0.1.0 (APK)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "Burym: Studnia",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#well",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/well/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/well-v0.1.0-5/Burym-Well-0.1.0-code5.apk",
+              "label": "Pobierz / Aktualizuj 0.1.0 (APK)"
+            }
+          ]
+        },
+        "en": {
+          "title": "Burym: Well",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#well",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/well/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/well-v0.1.0-5/Burym-Well-0.1.0-code5.apk",
+              "label": "Download / Update 0.1.0 (APK)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Бурим: Колодец",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#well",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/well/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/well-v0.1.0-5/Burym-Well-0.1.0-code5.apk",
+              "label": "Скачать / Обновить 0.1.0 (APK)"
+            }
+          ]
+        },
+        "be": {
+          "title": "Бурым: Калодзеж",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#well",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/well/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/well-v0.1.0-5/Burym-Well-0.1.0-code5.apk",
+              "label": "Спампаваць / Абнавіць 0.1.0 (APK)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bore",
+      "series": "burym",
+      "status": "published",
+      "socket": {
+        "parentId": "organization",
+        "slot": "field",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/bore.png",
+      "localized": {
+        "uk": {
+          "title": "Бурим: Прокол",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#bore",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/bore/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/prokol-v0.1.0-5/Burym-Prokol-0.1.0-code5.apk",
+              "label": "Завантажити / Оновити 0.1.0 (APK)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "Burym: Przewiert",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#bore",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/bore/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/prokol-v0.1.0-5/Burym-Prokol-0.1.0-code5.apk",
+              "label": "Pobierz / Aktualizuj 0.1.0 (APK)"
+            }
+          ]
+        },
+        "en": {
+          "title": "Burym: Horizontal drilling",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#bore",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/bore/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/prokol-v0.1.0-5/Burym-Prokol-0.1.0-code5.apk",
+              "label": "Download / Update 0.1.0 (APK)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Бурим: Прокол",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#bore",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/bore/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/prokol-v0.1.0-5/Burym-Prokol-0.1.0-code5.apk",
+              "label": "Скачать / Обновить 0.1.0 (APK)"
+            }
+          ]
+        },
+        "be": {
+          "title": "Бурым: Пракол",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#bore",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/bore/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/prokol-v0.1.0-5/Burym-Prokol-0.1.0-code5.apk",
+              "label": "Спампаваць / Абнавіць 0.1.0 (APK)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "hydrogeo",
+      "series": "burym",
+      "status": "planned",
+      "socket": {
+        "parentId": "organization",
+        "slot": "geo-service",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Бурим: GEO",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#hydrogeo",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Burym: GEO",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#hydrogeo",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Burym: GEO",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#hydrogeo",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Бурим: GEO",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#hydrogeo",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Бурым: GEO",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#hydrogeo",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-enterprise",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": null,
+        "slot": "hub",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Підприємство",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-enterprise",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Przedsiębiorstwo",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-enterprise",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Enterprise",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-enterprise",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Предприятие",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-enterprise",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Прадпрыемства",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-enterprise",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-dokshablon",
+      "series": "sfera",
+      "status": "published",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "documents",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/sfera-dokshablon.png",
+      "localized": {
+        "uk": {
+          "title": "Сфера: ДокШаблон",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-dokshablon",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/sfera-dokshablon/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1.apk",
+              "label": "Завантажити / Оновити 0.3.1 (APK)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1-PWA-Windows.zip",
+              "label": "ДокШаблон для ПК (PWA)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "Sfera: DokSzablon",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-dokshablon",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/sfera-dokshablon/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1.apk",
+              "label": "Pobierz / Aktualizuj 0.3.1 (APK)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1-PWA-Windows.zip",
+              "label": "DokSzablon na PC (PWA)"
+            }
+          ]
+        },
+        "en": {
+          "title": "Sfera: DokShablon",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-dokshablon",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/sfera-dokshablon/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1.apk",
+              "label": "Download / Update 0.3.1 (APK)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1-PWA-Windows.zip",
+              "label": "DokShablon for PC (PWA)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "Сфера: ДокШаблон",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-dokshablon",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/sfera-dokshablon/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1.apk",
+              "label": "Скачать / Обновить 0.3.1 (APK)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1-PWA-Windows.zip",
+              "label": "ДокШаблон для ПК (PWA)"
+            }
+          ]
+        },
+        "be": {
+          "title": "Сфера: ДокШаблон",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-dokshablon",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/sfera-dokshablon/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1.apk",
+              "label": "Спампаваць / Абнавіць 0.3.1 (APK)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.1/Sfera-DokShablon-0.3.1-PWA-Windows.zip",
+              "label": "ДокШаблон для ПК (PWA)"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfera-estimates",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "estimates",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Кошторис",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-estimates",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Kosztorys",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-estimates",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Estimates",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-estimates",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Смета",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-estimates",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Каштарыс",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-estimates",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-warehouse",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "warehouse",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Склад",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-warehouse",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Magazyn",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-warehouse",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Warehouse",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-warehouse",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Склад",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-warehouse",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Склад",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-warehouse",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-finance",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "finance",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Фінанси",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-finance",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Finanse",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-finance",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Finance",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-finance",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Финансы",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-finance",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Фінансы",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-finance",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-workshop",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "industrial",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Цех",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-workshop",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Warsztat",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-workshop",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Workshop",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-workshop",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Цех",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-workshop",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Цэх",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-workshop",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-site",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-workshop",
+        "slot": "industrial",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Дільниця",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-site",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Oddział",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-site",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Site",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-site",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Участок",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-site",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Участак",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-site",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-supervisor",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-site",
+        "slot": "industrial",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Керівник робіт",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-supervisor",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Kierownik",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-supervisor",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Supervisor",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-supervisor",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Руководитель работ",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-supervisor",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Кіраўнік работ",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-supervisor",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-crew",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-supervisor",
+        "slot": "industrial",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Бригада",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-crew",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Brygada",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-crew",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Crew",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-crew",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Бригада",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-crew",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Брыгада",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-crew",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-personnel",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "personnel",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Персонал",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-personnel",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Personel",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-personnel",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Personnel",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-personnel",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Персонал",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-personnel",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Персанал",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-personnel",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-training",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "training",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Навчання",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-training",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Szkolenia",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-training",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Training",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-training",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Обучение",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-training",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Навучанне",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-training",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-safety",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "safety",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Охорона праці",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-safety",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: BHP",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-safety",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Occupational safety",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-safety",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Охрана труда",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-safety",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Ахова працы",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-safety",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "sfera-security",
+      "series": "sfera",
+      "status": "planned",
+      "socket": {
+        "parentId": "sfera-enterprise",
+        "slot": "security",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": null,
+      "localized": {
+        "uk": {
+          "title": "Сфера: Охорона",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#sfera-security",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "pl": {
+          "title": "Sfera: Ochrona",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#sfera-security",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "en": {
+          "title": "Sfera: Security",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#sfera-security",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "ru": {
+          "title": "Сфера: Охрана",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#sfera-security",
+          "shareUrl": null,
+          "downloads": []
+        },
+        "be": {
+          "title": "Сфера: Ахова",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#sfera-security",
+          "shareUrl": null,
+          "downloads": []
+        }
+      }
+    },
+    {
+      "id": "useranenji",
+      "series": "other",
+      "status": "published",
+      "socket": {
+        "parentId": null,
+        "slot": "standalone",
+        "scope": "catalog-visual",
+        "runtimeConnection": "unverified"
+      },
+      "previewImage": "https://korniichuksl-gif.github.io/product-icons/share/useranenji.png",
+      "localized": {
+        "uk": {
+          "title": "UserANENJI Solar Monitor",
+          "catalogUrl": "https://korniichuksl-gif.github.io/index.html#useranenji",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/useranenji/",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/v0.3.1/UserAnenjiSolarMonitor-Setup-0.3.1.exe",
+              "label": "Завантажити / Оновити для Windows 0.3.1 (.exe)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/solar-monitor-tv-v0.2.4/UserAnenjiSolarMonitor-TV-0.2.4.apk",
+              "label": "Завантажити / Оновити для Android TV 0.2.4 (.apk)"
+            }
+          ]
+        },
+        "pl": {
+          "title": "UserANENJI Solar Monitor",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-pl.html#useranenji",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/useranenji/pl.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/v0.3.1/UserAnenjiSolarMonitor-Setup-0.3.1.exe",
+              "label": "Pobierz / Aktualizuj dla Windows 0.3.1 (.exe)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/solar-monitor-tv-v0.2.4/UserAnenjiSolarMonitor-TV-0.2.4.apk",
+              "label": "Pobierz / Aktualizuj dla Android TV 0.2.4 (.apk)"
+            }
+          ]
+        },
+        "en": {
+          "title": "UserANENJI Solar Monitor",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-en.html#useranenji",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/useranenji/en.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/v0.3.1/UserAnenjiSolarMonitor-Setup-0.3.1.exe",
+              "label": "Download / Update for Windows 0.3.1 (.exe)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/solar-monitor-tv-v0.2.4/UserAnenjiSolarMonitor-TV-0.2.4.apk",
+              "label": "Download / Update for Android TV 0.2.4 (.apk)"
+            }
+          ]
+        },
+        "ru": {
+          "title": "UserANENJI Solar Monitor",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-ru.html#useranenji",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/useranenji/ru.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/v0.3.1/UserAnenjiSolarMonitor-Setup-0.3.1.exe",
+              "label": "Скачать / Обновить для Windows 0.3.1 (.exe)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/solar-monitor-tv-v0.2.4/UserAnenjiSolarMonitor-TV-0.2.4.apk",
+              "label": "Скачать / Обновить для Android TV 0.2.4 (.apk)"
+            }
+          ]
+        },
+        "be": {
+          "title": "UserANENJI Solar Monitor",
+          "catalogUrl": "https://korniichuksl-gif.github.io/apps-be.html#useranenji",
+          "shareUrl": "https://korniichuksl-gif.github.io/download/useranenji/be.html",
+          "downloads": [
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/v0.3.1/UserAnenjiSolarMonitor-Setup-0.3.1.exe",
+              "label": "Спампаваць / Абнавіць для Windows 0.3.1 (.exe)"
+            },
+            {
+              "url": "https://github.com/korniichuksl-gif/useranenji-solar-monitor/releases/download/solar-monitor-tv-v0.2.4/UserAnenjiSolarMonitor-TV-0.2.4.apk",
+              "label": "Спампаваць / Абнавіць для Android TV 0.2.4 (.apk)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
