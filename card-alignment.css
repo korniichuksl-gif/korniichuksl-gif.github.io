@@ -1,0 +1,28 @@
+/* Align each row of the four Burym field cards without hard-coded heights. */
+@media (min-width:621px) {
+  #burym-family .family-branches { align-items:stretch; }
+  #burym-family .family-branches > article { display:flex;flex-direction:column; }
+  #burym-family .family-branches > article > section { flex:1 1 auto; }
+  #burym-family .family-branches > article > .guest-comments { margin-top:14px; }
+}
+@supports (grid-template-rows:subgrid) {
+  @media (min-width:621px) {
+    #burym-family .family-branches > article {
+      display:grid;grid-template-rows:subgrid;grid-row:span 9;align-self:stretch;row-gap:14px;
+    }
+    #burym-family .family-branches > article > section {
+      display:grid;grid-template-rows:subgrid;grid-row:1 / span 8;
+      row-gap:10px;align-items:start;align-self:stretch;
+    }
+    #burym-family .family-branches > article > section > .tile-header {grid-row:1;min-height:55px}
+    #burym-family .family-branches > article > section > .tile-status {grid-row:2}
+    #burym-family .family-branches > article > section > .tile-brief {grid-row:3}
+    #burym-family .family-branches > article > section > .tile-actions {grid-row:4;margin-top:0}
+    #burym-family .family-branches > article > section > .install-confirm {grid-row:5;margin:8px 0;line-height:1.6}
+    #burym-family .family-branches > article > section > .stable-release {grid-row:6}
+    #burym-family .family-branches > article > section > .downloads {grid-row:7}
+    #burym-family .family-branches > article > section > .tile-more {grid-row:8;align-self:stretch}
+    #burym-family .family-branches > article > .guest-comments {grid-row:9;margin:0;align-self:stretch}
+    #burym-family .family-branches:has(> article > .guest-comments[open]) > article > .guest-comments:not([open]) {align-self:start}
+  }
+}
