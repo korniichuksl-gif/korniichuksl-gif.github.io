@@ -65,3 +65,11 @@ article>section>.tile-more[open]>summary::before,article>section>.guest-comments
 article>section>.tile-more>summary:focus-visible,article>section>.guest-comments>summary:focus-visible{outline:2px solid #ffb15c;outline-offset:2px}
 article>section>.tile-more[open]>summary,article>section>.guest-comments[open]>summary{margin-bottom:12px}
 @supports(grid-template-rows:subgrid){@media(min-width:621px){#burym-family .family-branches>article>section>.guest-comments{margin-top:0}}}
+/* User-controlled motion preference; default respects OS accessibility. */
+#burym-family .catalog-motion-toggle{display:block;margin:0 0 12px auto;padding:6px 10px;min-height:32px;border:1px solid #528390;border-radius:8px;background:#0b2534;color:#a4dce3;font:600 .85rem/1.25 system-ui;cursor:pointer}
+#burym-family .catalog-motion-toggle[aria-pressed=true]{color:#a0eabc;border-color:#588a73}
+html[data-catalog-motion=on] #burym-family .org-spark-motion{display:inline}
+html[data-catalog-motion=on] #burym-family .org-spark-static{display:none}
+html[data-catalog-motion=off] #burym-family .org-spark-motion{display:none}
+html[data-catalog-motion=off] #burym-family .org-spark-static{display:inline}
+#burym-family .org-spark,#burym-family .org-spark-static{fill:#adffbd;filter:drop-shadow(0 0 2px #9affb0) drop-shadow(0 0 5px #53e887)}
