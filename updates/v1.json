@@ -3,18 +3,6 @@
   "releases": [
     {
       "packageId": "com.burymo.abyssinka",
-      "notes": "Окремий розділ Зв’язок, єдиний контактний діалог, підтверджені локальні QR-контакти; фізичний запуск месенджерів ще не перевірено. Резерв перед оновленням.",
-      "buildCode": 78,
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.11-78/Burym-Abyssinka-1.0.11-78.apk",
-      "productId": "BR-001",
-      "track": "prerelease",
-      "version": "1.0.11",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.11-78",
-      "sha256": "03e20974e3847c0f70dc76863a4e0da63767f3e7fa797d31b7a029f2ee780f21",
-      "channel": "github"
-    },
-    {
-      "packageId": "com.burymo.abyssinka",
       "notes": "Опублікований випуск GitHub",
       "buildCode": 70,
       "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.3-70/Burym-Abyssinka-1.0.3-70.apk",
@@ -26,42 +14,78 @@
       "channel": "github"
     },
     {
+      "packageId": "com.burymo.abyssinka",
+      "productId": "BR-001",
+      "track": "prerelease",
+      "version": "1.0.12",
+      "buildCode": 79,
+      "channel": "github",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/abyssinka-v1.0.12-79",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/abyssinka-v1.0.12-79/Burym-Abyssinka-1.0.12-79.apk",
+      "sha256": "5488b00f1137f0e7b26c25a7d298d08147907450e1694d7d628416a5c05d30a3",
+      "notes": "Спільне ядро серії: замовлення, меню, майстерня, фінанси, зв’язок і PDF. Фірмове оформлення, попередній перегляд і локальний шрифт для українських документів. Чиста фірмова крапля при запуску зі звуком польоту й води; малі підписи тулбара, тематичний фон та світлий варіант. Перед оновленням зробіть резервну копію."
+    },
+    {
       "packageId": "com.burymo.standard",
-      "notes": "Окремий розділ Зв’язок, єдиний контактний діалог, підтверджені локальні QR-контакти; фізичний запуск месенджерів ще не перевірено. Резерв перед оновленням.",
-      "buildCode": 14,
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.13-14/Burym-Typova-0.1.13-14.apk",
       "productId": "BR-002",
       "track": "prerelease",
-      "version": "0.1.13",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.13-14",
-      "sha256": "abe60c673c4789caf26339833d267aa211d24dd47a85db6b791cec7912294daf",
-      "channel": "github"
-    },
-    {
-      "packageId": "com.burymo.organization",
-      "productId": "BR-005",
-      "track": "prerelease",
-      "version": "0.1.11",
-      "buildCode": 13,
+      "version": "0.1.14",
+      "buildCode": 15,
       "channel": "github",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.11",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.11/Burym-Organization-0.1.11.apk",
-      "sha256": "96f9f0bf987f948871eab60ae9a3e73f7a43cb7b54257a75ea4cfeab577e1943",
-      "notes": "Зв’язок із замовником, постачальником, бригадою; підтверджені локальні QR-контакти. Віддалена синхронізація та вбудований чат не включені. Резерв перед оновленням."
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/typova-v0.1.14-15",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/typova-v0.1.14-15/Burym-Typova-0.1.14-15.apk",
+      "sha256": "fe8bbe117c00ed0ab7053f17236a3953d9acd17fb8d5a86e12c6f1a6407fd48a",
+      "notes": "Спільне ядро серії: замовлення, меню, майстерня, фінанси, зв’язок і PDF. Фірмове оформлення, попередній перегляд і локальний шрифт для українських документів. Чиста фірмова крапля при запуску зі звуком польоту й води; малі підписи тулбара, тематичний фон та світлий варіант. Перед оновленням зробіть резервну копію."
     },
     {
       "packageId": "com.burymo.organization",
       "productId": "BR-005",
       "track": "prerelease",
-      "version": "0.1.11",
-      "buildCode": 13,
+      "version": "0.1.12",
+      "buildCode": 14,
+      "channel": "github",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-android-v0.1.12",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-android-v0.1.12/Burym-Organization-0.1.12.apk",
+      "sha256": "8c9b55052f3f29a0c3ab626d48ef38278f57f9ce4514679a8e206aae66aa4aea",
+      "notes": "Керування замовленнями, майстернею, кошторисами і документами; QR-призначення й звіти бригад, збереження окремого робочого простору. Настільна версія працює офлайн. Фірмова стартова крапля, підкладка; збереження підписаної ліцензії перевірено."
+    },
+    {
+      "packageId": "com.burymo.organization",
+      "productId": "BR-005",
+      "track": "prerelease",
+      "version": "0.1.12",
+      "buildCode": 14,
       "channel": "pwa",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.12",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.12/Burym-Organization-Office-0.1.12.zip",
+      "sha256": "34bd2ef7ebcc86dea977489fc945158fffed5426a6624ba3de0b378f272c5953",
+      "notes": "Керування замовленнями, майстернею, кошторисами і документами; QR-призначення й звіти бригад, збереження окремого робочого простору. Настільна версія працює офлайн. Фірмова стартова крапля, підкладка; збереження підписаної ліцензії перевірено.",
       "platform": "windows-office",
-      "origin": "http://127.0.0.1:8080",
-      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/organization-office-v0.1.11",
-      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/organization-office-v0.1.11/Burym-Organization-Office-0.1.11.zip",
-      "sha256": "c9493f41a8e7c1fb77fd17595000562e3b591faeb58cb116ecbfd4568d64efcf",
-      "notes": "Зв’язок із замовником, постачальником, бригадою; підтверджені локальні QR-контакти. Віддалена синхронізація та вбудований чат не включені. Резерв перед оновленням."
+      "origin": "http://127.0.0.1:8080"
+    },
+    {
+      "packageId": "com.burymo.well",
+      "productId": "BR-003",
+      "track": "prerelease",
+      "version": "0.1.0",
+      "buildCode": 5,
+      "channel": "github",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/well-v0.1.0-5",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/well-v0.1.0-5/Burym-Well-0.1.0-code5.apk",
+      "sha256": "09b705361ae09a2aca7cfea5425dc594a03ea341b5c57bb1acf7f94ecadab55c",
+      "notes": "Спільне ядро серії: замовлення, меню, майстерня, фінанси, зв’язок і PDF. Фірмове оформлення, попередній перегляд і локальний шрифт для українських документів. Чиста фірмова крапля при запуску зі звуком польоту й води; малі підписи тулбара, тематичний фон та світлий варіант. Перед оновленням зробіть резервну копію."
+    },
+    {
+      "packageId": "com.burymo.prokol",
+      "productId": "BR-006",
+      "track": "prerelease",
+      "version": "0.1.0",
+      "buildCode": 5,
+      "channel": "github",
+      "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/tag/prokol-v0.1.0-5",
+      "asset": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/prokol-v0.1.0-5/Burym-Prokol-0.1.0-code5.apk",
+      "sha256": "1354e75a2582126d252a02127fcc5f891b0026b5e3fd78f509e032adcde43fa0",
+      "notes": "Спільне ядро серії: замовлення, меню, майстерня, фінанси, зв’язок і PDF. Фірмове оформлення, попередній перегляд і локальний шрифт для українських документів. Чиста фірмова крапля при запуску зі звуком польоту й води; малі підписи тулбара, тематичний фон та світлий варіант. Перед оновленням зробіть резервну копію."
     }
   ],
   "selfHostedArchives": [

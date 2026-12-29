@@ -4,6 +4,8 @@ const cards={
  abyssinka:/^Burym-Abyssinka-.*\.apk$/i,
  typova:/^Burym(?:o)?-Typova-.*\.apk$/i,
  organization:/^Burym-Organization-(?:Office-\d+\.\d+\.\d+\.zip|.*(?:-(?:PWA|selfhost)\.zip|\.apk))$/i,
+ well:/^Burym-Well-.*\.apk$/i,
+ bore:/^Burym-Prokol-.*\.apk$/i,
  useranenji:/^UserAnenjiSolarMonitor-(?:Setup-.*\.exe|TV-.*\.apk)$/i
 };
 const TTL=300000,MAX_PAGES=3;
@@ -29,7 +31,7 @@ async function counts(repo,ids){
 function show(info,ids){if(!valid(info,ids))return;for(const id of ids){const node=document.querySelector("#"+id+" .downloads");if(!node)continue;
  const b=node.querySelector("b"),time=node.querySelector("time");if(!b||!time)continue;b.textContent=number.format(info.values[id]);time.dateTime=new Date(info.time).toISOString();time.textContent=new Date(info.time).toLocaleString(locale,{dateStyle:"short",timeStyle:"short"});time.setAttribute("title",waitLabel+" "+time.textContent);
 }}
-async function update(repo,ids){const key="downloads:v3:"+repo;let saved;try{saved=JSON.parse(localStorage.getItem(key))}catch{}const cached=valid(saved,ids)?saved:null;let info=cached;
+async function update(repo,ids){const key="downloads:v4:"+repo;let saved;try{saved=JSON.parse(localStorage.getItem(key))}catch{}const cached=valid(saved,ids)?saved:null;let info=cached;
  if((!cached||Date.now()-cached.time>TTL)&&!(Number.isFinite(saved?.retryAt)&&Date.now()<saved.retryAt)){
   try{info={time:Date.now(),values:await counts(repo,ids)};try{localStorage.setItem(key,JSON.stringify(info))}catch{}}
   catch(e){try{localStorage.setItem(key,JSON.stringify({...cached,retryAt:e?.retryAt??Date.now()+60000}))}catch{}}
@@ -37,5 +39,5 @@ async function update(repo,ids){const key="downloads:v3:"+repo;let saved;try{sav
  // If no valid fresh or cached aggregate exists, the dated, verified static snapshot stays visible.
  show(info,ids);
 }
-update(owner+".github.io",["abyssinka","typova","organization"]);
+update(owner+".github.io",["abyssinka","typova","organization","well","bore"]);
 update("useranenji-solar-monitor",["useranenji"]);
