@@ -4,17 +4,41 @@
     {
       "cardId": "organization",
       "enabled": true,
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "targets": [
         {
           "productId": "BR-005",
           "channel": "github",
-          "buildCode": 13
+          "buildCode": 14
         },
         {
           "productId": "BR-005",
           "channel": "pwa",
-          "buildCode": 13
+          "buildCode": 14
+        }
+      ]
+    },
+    {
+      "cardId": "abyssinka",
+      "enabled": true,
+      "date": "2026-12-29",
+      "targets": [
+        {
+          "productId": "BR-001",
+          "channel": "github",
+          "buildCode": 79
+        }
+      ]
+    },
+    {
+      "cardId": "typova",
+      "enabled": true,
+      "date": "2026-12-29",
+      "targets": [
+        {
+          "productId": "BR-002",
+          "channel": "github",
+          "buildCode": 15
         }
       ]
     }
