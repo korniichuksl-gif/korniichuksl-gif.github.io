@@ -1,6 +1,7 @@
 'use strict';
 const locale=document.documentElement.lang,number=new Intl.NumberFormat(locale),owner="korniichuksl-gif";
 const cards={
+ "sfera-dokshablon":/^Sfera-DokShablon-\d+\.\d+\.\d+(?:\.apk|-PWA-Windows\.zip)$/i,
  abyssinka:/^Burym-Abyssinka-.*\.apk$/i,
  typova:/^Burym(?:o)?-Typova-.*\.apk$/i,
  organization:/^Burym-Organization-(?:Office-\d+\.\d+\.\d+\.zip|.*(?:-(?:PWA|selfhost)\.zip|\.apk))$/i,
@@ -39,5 +40,5 @@ async function update(repo,ids){const key="downloads:v4:"+repo;let saved;try{sav
  // If no valid fresh or cached aggregate exists, the dated, verified static snapshot stays visible.
  show(info,ids);
 }
-update(owner+".github.io",["abyssinka","typova","organization","well","bore"]);
+update(owner+".github.io",["abyssinka","typova","organization","well","bore","sfera-dokshablon"]);
 update("useranenji-solar-monitor",["useranenji"]);

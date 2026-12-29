@@ -1,0 +1,51 @@
+/* Sfera catalog: Sfera family colors use original module icon palette. */
+#sfera-family{--sfera-a:#7adbc4;--sfera-border:#508e83;--sfera-ink:#e7f7f4;--sfera-muted:#a9c4c7;--sfera-cold:#738e8d;background:linear-gradient(155deg,#123d47,#10232b);border-color:#568b83;color:var(--sfera-ink)}
+.family-nav a[href="#sfera-family"]{border-color:#6bcabb;color:#9ce4d4}
+#sfera-family .family-title{color:var(--sfera-ink)}#sfera-family .family-note{color:var(--sfera-muted)}
+#sfera-family .sfera-family-globe,#sfera-family .sfera-icon{background:transparent;border:0;border-radius:0;object-fit:contain;flex:none}
+#sfera-family .sfera-family-globe{width:54px;height:54px}
+#sfera-family .family-hub-label{color:#9ce4d4}
+#sfera-family .sfera-hub{width:min(100%,490px)}
+#sfera-family .sfera-hub>article{border:2px dashed var(--sfera-border);border-radius:18px}
+#sfera-family .sfera-hub>article>section{background:#17343b;border-radius:16px;color:var(--sfera-ink);min-width:0;gap:10px}
+#sfera-family .sfera-hub>article>section>.tile-status{color:#b5cec9}
+#sfera-family .sfera-hub>article>section>.tile-brief,#sfera-family .sfera-hub>article>section>.tile-more p,#sfera-family .sfera-comments p{color:var(--sfera-muted)}
+#sfera-family .sfera-unavailable{display:block;width:100%;box-sizing:border-box;min-height:56px;padding:13px 18px;background:#213e44;color:#bbd1ce;border:1px dashed #73968f;font:650 .96rem/1.35 system-ui,sans-serif;text-align:center;cursor:not-allowed;border-radius:12px;white-space:normal}
+#sfera-family .sfera-hub>article>section>.tile-more{border-color:var(--sfera-border)}
+#sfera-family .sfera-hub>article>section>.sfera-comments{padding:0;margin:10px 0 0;border:0;background:transparent;border-radius:0;min-width:0;max-width:100%;box-sizing:border-box}
+#sfera-family .sfera-hub>article>section>.tile-more>summary,#sfera-family .sfera-hub>article>section>.sfera-comments>summary{display:flex;align-items:center;gap:8px;list-style:none;box-sizing:border-box;width:100%;height:56px;min-height:56px;padding:8px 10px;border:1px solid var(--sfera-border);border-radius:9px;font-size:.96rem;font-weight:650;line-height:1.3;color:var(--sfera-a);overflow-wrap:anywhere;cursor:pointer}
+#sfera-family .sfera-comments>summary::-webkit-details-marker{display:none}
+#sfera-family .sfera-comments>summary::before{content:"";width:0;height:0;flex:none;border-left:8px solid currentColor;border-top:5px solid transparent;border-bottom:5px solid transparent}
+#sfera-family .sfera-comments[open]>summary::before{transform:rotate(90deg)}
+#sfera-family .sfera-comments[open]>summary{margin-bottom:12px}
+#sfera-family .sfera-comments>p{font-size:.94rem;margin:0 0 6px;line-height:1.55}
+#sfera-family .sfera-connector{width:100%;margin:0;height:116px;display:flex;justify-content:center;pointer-events:none}
+#sfera-family .sfera-connector svg{display:block;overflow:visible}
+#sfera-family .sfera-socket-node rect{fill:#17343b;stroke:#78918f;stroke-width:1.5}
+#sfera-family .sfera-socket-node path,#sfera-family .sfera-plug-node path{fill:none;stroke:#a4b8b5;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#sfera-family .sfera-wire{fill:none;stroke:#849b98;stroke-dasharray:5 6;stroke-width:2}
+#sfera-family .sfera-connector-label{margin:0 0 10px;text-align:center;font-size:.82rem;color:#a9c4c7;font-weight:650}
+#sfera-family .sfera-commercial{margin:24px 0 0;padding:17px;background:#143138;border:1px solid #3d6665;border-radius:14px}
+#sfera-family .sfera-commercial h3{margin:0 0 12px;font-size:1.1rem;color:#d8f4ee}
+#sfera-family .sfera-commercial-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#sfera-family .sfera-commercial-card{display:flex;flex-direction:column;gap:9px;padding:14px;border:1px dashed #76958f;min-width:0;background:#183b40;border-radius:10px}
+#sfera-family .sfera-commercial-card h4{margin:0;font-size:1rem;color:#9ce4d4}
+#sfera-family .sfera-commercial-card.sponsor h4,#sfera-family .sfera-commercial-card.direct h4{color:#ffc477}
+#sfera-family .sfera-commercial-card p{font-size:.84rem;color:var(--sfera-muted);margin:0;overflow-wrap:anywhere}
+#sfera-family .sfera-commercial-card strong{margin-top:auto;font-size:.78rem;font-weight:650;color:#bccdca;overflow-wrap:anywhere}
+#sfera-family [id]{scroll-margin-top:76px}
+@media(max-width:760px){#sfera-family .sfera-commercial-grid{grid-template-columns:1fr}#sfera-family .sfera-family-globe{width:44px;height:44px}#sfera-family .sfera-connector{height:88px}#sfera-family .sfera-connector svg{height:88px}}
+@media(max-width:620px){#sfera-family .sfera-hub>article>section{padding:14px}#sfera-family .sfera-hub .sfera-icon{width:58px;height:58px}#sfera-family .sfera-family-globe{width:38px;height:38px}#sfera-family .sfera-commercial{padding:12px}}
+.family-switchboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 20px;width:min(100%,900px)}.family-nav-group{display:flex;flex-direction:column;align-items:stretch;gap:5px;padding:10px 14px;border:1px solid #437280;border-radius:12px;min-width:0;background:#102c3b}.family-nav-group a{display:block;color:#a5e9ef;text-decoration:none;padding:5px 9px;border-radius:7px;font-size:1rem}.family-nav-group .family-nav-heading{font-weight:800;border-bottom:1px solid #42717c;padding:8px 7px;margin-bottom:5px}.family-nav-group .family-nav-app:before{content:"•";margin-right:9px;color:#76c8d6}.family-nav-group.sfera-nav{border-color:#5d9e8b}.family-nav-group.sfera-nav a{color:#94e0ce}.family-nav-group.sfera-nav .family-nav-app:before{color:#94e0ce}.family-nav-group.other-nav a{color:#ffc477}.family-nav-group.other-nav .family-nav-app:before{color:#ffc477}.family-nav-group a:hover,.family-nav-group a:focus-visible{background:#244758;outline:1px solid currentColor}
+#sfera-family .sfera-planned-wires{height:82px;width:min(100%,900px);margin:0 auto}#sfera-family .sfera-planned-wires svg{width:100%;height:100%}#sfera-family .sfera-branch{margin:20px 0}#sfera-family .sfera-branch>h3{text-align:center;color:#99ded1;font-size:1.12rem;margin:12px 0}#sfera-family .sfera-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}#sfera-family .sfera-grid>article{min-width:0;display:flex;flex-direction:column;border:1px solid #528e83;border-radius:18px;background:#17343b}#sfera-family .sfera-grid>article.sfera-planned{border-style:dashed;opacity:.9}#sfera-family .sfera-grid>article>section{display:flex;flex:1;flex-direction:column;gap:10px;min-width:0;color:#e7f7f4;padding:17px;border-radius:16px;background:#17343b}#sfera-family .sfera-card .tile-header{min-height:72px;align-items:center}#sfera-family .sfera-grid .tile-header h2{font-size:1.05rem;line-height:1.2;overflow-wrap:normal}#sfera-family .sfera-grid .tile-header .tile-icon,#sfera-family .sfera-planned-icon{width:56px;height:56px;flex:none}#sfera-family .sfera-planned-icon{position:relative;display:grid;place-items:center}#sfera-family .sfera-planned-icon img{position:absolute;width:100%;height:100%;object-fit:contain;opacity:.9}#sfera-family .sfera-planned-icon svg{position:relative;width:35px;height:35px;stroke:#e4f8f5;stroke-width:1.6;fill:#19454b80;filter:drop-shadow(0 1px 2px #072020);stroke-linecap:round;stroke-linejoin:round}#sfera-family .sfera-grid .tile-brief{color:#b8d2cf;flex:1}#sfera-family .sfera-grid .tile-status{color:#b5cec9}#sfera-family .sfera-grid .sfera-released .tile-status{color:#ffb962}#sfera-family .sfera-grid .tile-more,#sfera-family .sfera-grid .sfera-comments{margin:0;border:0;background:none;padding:0}#sfera-family .sfera-grid .tile-more>summary,#sfera-family .sfera-grid .sfera-comments>summary{display:flex;align-items:center;gap:8px;min-height:56px;padding:8px 10px;border:1px solid #508e83;border-radius:9px;font-size:.92rem;color:#7adbc4;cursor:pointer}#sfera-family .sfera-grid .tile-more>summary::before{content:"▸"}#sfera-family .sfera-grid .sfera-comments>summary::before{content:"▸"}#sfera-family .sfera-grid .tile-more[open]>summary::before,#sfera-family .sfera-grid .sfera-comments[open]>summary::before{content:"▾"}#sfera-family .sfera-grid .download{display:block;padding:12px 10px;text-align:center;white-space:normal;overflow-wrap:anywhere}#sfera-family .sfera-branch:nth-of-type(3) .sfera-planned-icon img{filter:hue-rotate(20deg)}
+@media(max-width:1100px){#sfera-family .sfera-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.family-switchboard{grid-template-columns:1fr}.family-nav-group{padding:8px 12px}.family-nav-group .family-nav-app{padding:3px 6px}#sfera-family .sfera-grid{grid-template-columns:1fr}#sfera-family .sfera-planned-wires{height:50px}}
+.family-switchboard{align-items:stretch!important}.family-nav-group{align-self:stretch;justify-content:flex-start}
+#sfera-family .sfera-branch:first-of-type .sfera-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#sfera-family .sfera-released{grid-column:1/-1;justify-self:center;width:min(100%,640px)}
+#sfera-family .sfera-released .tile-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#sfera-family .sfera-grid .tile-more>summary,#sfera-family .sfera-grid .sfera-comments>summary,#sfera-family .sfera-grid .guest-comments>summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:56px;height:56px;font-weight:650;padding:8px 10px;line-height:1.25;border:1px solid #508e83;border-radius:9px;color:#7adbc4}
+#sfera-family .sfera-grid summary::-webkit-details-marker{display:none}
+#sfera-family .sfera-grid .tile-more>summary::before,#sfera-family .sfera-grid .sfera-comments>summary::before{content:"▸";flex:none}
+#sfera-family .sfera-grid .tile-more[open]>summary::before,#sfera-family .sfera-grid .sfera-comments[open]>summary::before{content:"▾"}
+#sfera-family .sfera-grid .sfera-planned .tile-brief{min-height:32px}
+@media(max-width:820px){#sfera-family .sfera-branch:first-of-type .sfera-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){#sfera-family .sfera-branch:first-of-type .sfera-grid{grid-template-columns:1fr}#sfera-family .sfera-released .tile-actions{grid-template-columns:1fr}}
