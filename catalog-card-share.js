@@ -30,11 +30,8 @@ if(fullCards.length){
  function uniformFamilyCards(){
   pending=false;
   for(const p of panels){
-   const cards=[...p.querySelectorAll('article[data-card-id].card-modal-ready')];if(!cards.length)continue;
+   const cards=[...p.querySelectorAll('article[data-card-id].card-modal-ready:not(#organization):not(#sfera-enterprise):not(#hydrogeo)')];if(!cards.length)continue;
    for(const prop of ['--catalog-card-height','--catalog-header-height','--catalog-status-height','--catalog-hub-width'])p.style.removeProperty(prop);
-   // The siblings determine a hub's actual width, including responsive border/padding.
-   const sibling=p.querySelector('.sfera-grid > article.card-modal-ready,.family-branches > article.card-modal-ready');
-   if(sibling)p.style.setProperty('--catalog-hub-width',sibling.getBoundingClientRect().width+'px');
    const maxSize=sel=>Math.ceil(Math.max(0,...cards.map(c=>c.querySelector(sel)?.getBoundingClientRect().height||0)));
    p.style.setProperty('--catalog-header-height',maxSize('.tile-header')+'px');
    p.style.setProperty('--catalog-status-height',maxSize('.tile-status')+'px');

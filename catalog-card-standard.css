@@ -70,3 +70,47 @@ body.catalog-card-standard #burym-family .geo-integration-node>.family-hub{width
 .card-share-dialog header .sfera-planned-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .card-share-dialog header .sfera-planned-icon svg{position:relative;width:38px;height:38px;stroke:#e4f8f5;stroke-width:1.6;fill:#19454b80;stroke-linecap:round;stroke-linejoin:round}
 .card-share-dialog header svg.tile-icon{width:66px;height:66px;flex:none}
+
+/* Wide hierarchy cards: the hub and shared GEO layer span the family, child cards stay in their compact grid. */
+body.catalog-card-standard #burym-family>.family-hub,
+body.catalog-card-standard #sfera-family>.family-hub,
+body.catalog-card-standard #burym-family .geo-integration-node{width:100%;max-width:none}
+body.catalog-card-standard .family-panel article:is(#organization,#sfera-enterprise,#hydrogeo).card-modal-ready{
+ --catalog-card-height:0px;--catalog-header-height:62px;--catalog-status-height:24px
+}
+body.catalog-card-standard #sfera-family .sfera-planned-wires{width:100%;max-width:none}
+body.catalog-card-standard #burym-family .geo-connectors{height:38px}
+body.catalog-card-standard #burym-family .geo-connectors::before,
+body.catalog-card-standard #burym-family .geo-connectors::after{display:none}
+body.catalog-card-standard #burym-family .geo-connectors>span{position:relative;display:block;height:100%;border-left:2px dashed #80c9d5}
+body.catalog-card-standard #burym-family .geo-connectors>span::after{content:"";position:absolute;bottom:-1px;left:-6px;width:10px;height:7px;border:1px solid #80c9d5;border-radius:3px;background:#15343e}
+body.catalog-card-standard #burym-family .geo-integration-node{position:relative;margin-top:0}
+body.catalog-card-standard #burym-family .geo-integration-node>.family-title{
+ position:absolute;top:-30px;left:50%;transform:translateX(-50%);z-index:1;width:max-content;max-width:46%;margin:0;
+ padding:2px 8px;background:#102f40;border-radius:4px;font-size:.91rem;text-align:center;line-height:1.3
+}
+/* At two and one column, a shared rail connects each visible row without drawing orphan endpoints. */
+@media(max-width:1000px){
+ body.catalog-card-standard #burym-family .org-wires{height:36px;background:linear-gradient(#66a8b8,#66a8b8) 50% 0/2px 14px no-repeat}
+ body.catalog-card-standard #burym-family .org-wires svg{display:none}
+ body.catalog-card-standard #burym-family .org-wires::before{content:"";position:absolute;top:12px;bottom:0;left:0;right:50%;border-top:2px solid #66a8b8;border-left:2px solid #66a8b8;border-radius:9px 0 0 0}
+ body.catalog-card-standard #burym-family .org-wires::after{content:"";position:absolute;top:-7px;left:calc(50% - 9px);width:18px;height:12px;border:1px solid #80efa3;border-radius:4px;background:#184439}
+ body.catalog-card-standard #burym-family .family-branches{border-left:2px solid #66a8b8;padding:15px 0 0 12px;row-gap:25px}
+ body.catalog-card-standard #burym-family .family-branches>article.card-modal-ready::before{display:block!important;content:"";position:absolute;left:50%;top:-12px;height:12px;border-left:2px solid #66a8b8}
+ body.catalog-card-standard #burym-family .family-branches>article.card-modal-ready:nth-child(2n+1)::after{content:"";position:absolute;top:-12px;left:-14px;width:calc(150% + 28px);border-top:2px solid #66a8b8;pointer-events:none}
+ body.catalog-card-standard #burym-family .geo-connectors{display:block;height:38px;border-left:2px dashed #80c9d5}
+ body.catalog-card-standard #burym-family .geo-connectors>span{display:none}
+ body.catalog-card-standard #burym-family .geo-integration-node>.family-title{max-width:80%;top:-30px}
+}
+@media(max-width:620px){
+ body.catalog-card-standard #burym-family .family-branches{padding-left:10px}
+ body.catalog-card-standard #burym-family .family-branches>article.card-modal-ready::after{content:"";position:absolute;top:-12px;left:-12px;width:calc(50% + 12px);border-top:2px solid #66a8b8;pointer-events:none}
+ body.catalog-card-standard #burym-family .family-branches>article.card-modal-ready:nth-child(2n+1)::after{left:-12px;width:calc(50% + 12px)}
+}
+
+/* Released Sfera product: same size and button placement, brighter active appearance. */
+body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready{background:#1b5156!important;border-color:#8ce8ce!important;box-shadow:0 0 16px rgba(106,222,187,.13)}
+body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready>section{background:#19464e!important}
+body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready>section>.tile-brief{background:#123740!important;border-color:#5a9c98!important}
+body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready>section>.tile-status{color:#b6ffd7!important}
+body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready .tile-header .tile-icon{filter:brightness(1.12) drop-shadow(0 0 6px rgba(121,255,205,.42))}

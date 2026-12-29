@@ -47,7 +47,7 @@ for(const [lang,[catalog,file,all,download,share,note]] of Object.entries(langs)
   const cardPattern=new RegExp('(<article id="'+id+'"[^>]*>[\\s\\S]*?<div class="tile-actions"[^>]*>)([\\s\\S]*?)(</div>)');
   updated=updated.replace(cardPattern,(_,start,actions,end)=>start+actions.replace(/<a class="card-permalink"[^>]*>[\s\S]*?<\/a>/g,'')+'<a class="card-permalink" href="'+urlFor(id,lang)+'">'+escape(openText[lang])+'</a>'+end);
  }
- updated=updated.replace(/<script src="catalog-card-share\.js(?:\?[^"]*)?" defer><\/script>\s*/g,'').replace('</head>','<script src="catalog-card-share.js?v=standard2" defer></script>\n</head>');
+ updated=updated.replace(/<script src="catalog-card-share\.js(?:\?[^"]*)?" defer><\/script>\s*/g,'').replace('</head>','<script src="catalog-card-share.js?v=standard3" defer></script>\n</head>');
  if(updated!==html)fs.writeFileSync(path.join(root,catalog),updated,'utf8');
 }
 console.log('Generated 35 language-specific stable download pages and 5 catalog previews.');

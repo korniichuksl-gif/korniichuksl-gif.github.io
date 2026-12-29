@@ -33,36 +33,58 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
     function l(c){const rgb=c.match(/[\d.]+/g).slice(0,3).map(Number).map(v=>{const n=v/255;return n<=.04045?n/12.92:((n+.055)/1.055)**2.4});return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]}
     function contrast(a,b){const values=[l(a),l(b)].sort((x,y)=>y-x);return (values[0]+.05)/(values[1]+.05)}
     return code.map(selector=>{
-     const p=document.querySelector(selector);return {family:selector,cards:[...p.querySelectorAll('article[data-card-id].card-modal-ready')].map(c=>{
+     const p=document.querySelector(selector);return {family:selector,innerWidth:p.clientWidth-parseFloat(getComputedStyle(p).paddingLeft)-parseFloat(getComputedStyle(p).paddingRight),cards:[...p.querySelectorAll('article[data-card-id].card-modal-ready')].map(c=>{
       const s=c.querySelector(':scope > section'),b=s.querySelector(':scope>.card-permalink'),title=s.querySelector('.tile-header h2'),status=s.querySelector('.tile-status'),brief=s.querySelector('.tile-brief'),rect=c.getBoundingClientRect(),sr=s.getBoundingClientRect(),br=b.getBoundingClientRect(),ts=getComputedStyle(title),ss=getComputedStyle(s),bs=getComputedStyle(b),cs=getComputedStyle(brief),ps=getComputedStyle(status);
-      return {id:c.id,w:rect.width,h:rect.height,x:rect.x,y:rect.y,bottom:sr.bottom-br.bottom,buttonH:br.height,buttonW:br.width,buttonText:b.textContent,font:ts.fontSize,buttonFont:bs.fontSize,cardbg:ss.backgroundColor,briefbg:cs.backgroundColor,buttonbg:bs.backgroundColor,contrast:[contrast(ts.color,ss.backgroundColor),contrast(ps.color,ss.backgroundColor),contrast(cs.color,cs.backgroundColor),contrast(bs.color,bs.backgroundColor)],opacity:getComputedStyle(c).opacity,buttonLast:s.lastElementChild===b,scrollWidth:c.scrollWidth,clientWidth:c.clientWidth,titleScroll:title.scrollWidth,titleWidth:title.clientWidth,briefScroll:brief.scrollWidth,briefWidth:brief.clientWidth,hiddenDetails:[...s.querySelectorAll(':scope>.tile-more,:scope>.guest-comments,:scope>.sfera-comments')].every(e=>getComputedStyle(e).display==='none')};
+      return {id:c.id,w:rect.width,h:rect.height,x:rect.x,y:rect.y,bottom:sr.bottom-br.bottom,buttonH:br.height,buttonW:br.width,buttonText:b.textContent,font:ts.fontSize,buttonFont:bs.fontSize,cardbg:ss.backgroundColor,briefbg:cs.backgroundColor,buttonbg:bs.backgroundColor,contrast:[contrast(ts.color,ss.backgroundColor),contrast(ps.color,ss.backgroundColor),contrast(cs.color,cs.backgroundColor),contrast(bs.color,bs.backgroundColor)],opacity:getComputedStyle(c).opacity,buttonLast:s.lastElementChild===b,scrollWidth:s.scrollWidth,clientWidth:s.clientWidth,titleScroll:title.scrollWidth,titleWidth:title.clientWidth,briefScroll:brief.scrollWidth,briefWidth:brief.clientWidth,hiddenDetails:[...s.querySelectorAll(':scope>.tile-more,:scope>.guest-comments,:scope>.sfera-comments')].every(e=>getComputedStyle(e).display==='none')};
      })};
     })
    },code);
    for(const fam of results){
-    const first=fam.cards[0];
+    const isHub=c=>['organization','sfera-enterprise','hydrogeo'].includes(c.id);
+    const first=fam.cards.find(c=>!isHub(c));
     for(const c of fam.cards){
-     assert.ok(Math.abs(c.w-first.w)<=1.1,JSON.stringify({f,width,family:fam.family,widthMismatch:[first.id,first.w,c.id,c.w]}));
-     assert.ok(Math.abs(c.h-first.h)<=1.1,JSON.stringify({f,width,family:fam.family,heightMismatch:[first.id,first.h,c.id,c.h]}));
+     if(isHub(c)){
+      assert.ok(Math.abs(c.w-fam.innerWidth)<=1.1,JSON.stringify({f,width,family:fam.family,hub:c.id,actual:c.w,expected:fam.innerWidth}));
+      assert.ok(c.w>=first.w,JSON.stringify({f,width,hub:c.id,child:first.w}));
+     }else{
+      assert.ok(Math.abs(c.w-first.w)<=1.1,JSON.stringify({f,width,family:fam.family,widthMismatch:[first.id,first.w,c.id,c.w]}));
+      assert.ok(Math.abs(c.h-first.h)<=1.1,JSON.stringify({f,width,family:fam.family,heightMismatch:[first.id,first.h,c.id,c.h]}));
+     }
      assert.ok(Math.abs(c.bottom-first.bottom)<=1.1,JSON.stringify({f,width,bottom:[first.id,first.bottom,c.id,c.bottom]}));
      assert.ok(Math.abs(c.buttonH-first.buttonH)<=1.1,JSON.stringify({f,width,buttonH:[first.id,first.buttonH,c.id,c.buttonH]}));
-     assert.equal(c.buttonText,first.buttonText);assert.equal(c.font,first.font);assert.equal(c.buttonFont,first.buttonFont);assert.equal(c.cardbg,first.cardbg);assert.equal(c.briefbg,first.briefbg);assert.equal(c.buttonbg,first.buttonbg);
+     assert.equal(c.buttonText,first.buttonText);assert.equal(c.font,first.font);assert.equal(c.buttonFont,first.buttonFont);const standard=fam.cards.find(x=>x.id!=='sfera-dokshablon')||first;if(c.id==='sfera-dokshablon'){assert.notEqual(c.cardbg,standard.cardbg);assert.notEqual(c.briefbg,standard.briefbg)}else{assert.equal(c.cardbg,standard.cardbg);assert.equal(c.briefbg,standard.briefbg)}assert.equal(c.buttonbg,first.buttonbg);
      assert.equal(c.opacity,'1');assert.equal(c.buttonLast,true);assert.equal(c.hiddenDetails,true);
      assert.ok(c.contrast.every(v=>v>=4.5),JSON.stringify({f,width,id:c.id,contrast:c.contrast}));
      assert.ok(c.scrollWidth<=c.clientWidth+1&&c.titleScroll<=c.titleWidth+1&&c.briefScroll<=c.briefWidth+1,JSON.stringify({f,width,overflow:c}));
     }
    }
+
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    assert.equal(await page.locator('#burym-family .org-wires svg .org-wire').count(),4);
    assert.equal(await page.locator('#sfera-family .sfera-planned-wires svg path').count(),3);
-   if(f==='index.html'){
-    await page.locator('#sfera-family .sfera-branch').first().scrollIntoViewIfNeeded();
-    await page.screenshot({path:path.join(output,'sfera-'+width+'.png')});
-    await page.locator('#burym-family .family-branches').scrollIntoViewIfNeeded();
-    await page.screenshot({path:path.join(output,'burym-'+width+'.png')});
+   const wire=await page.evaluate(()=>{
+    const org=document.querySelector('#burym-family .org-wires'),svg=org.querySelector('svg'),fields=[...document.querySelectorAll('#burym-family .family-branches>article')],center=e=>{const r=e.getBoundingClientRect();return r.left+r.width/2};
+    const geo=document.querySelector('#burym-family .geo-connectors'),fan=document.querySelector('#sfera-family .sfera-planned-wires'),fr=fan.getBoundingClientRect();
+    return {orgDisplay:getComputedStyle(svg).display,fields:fields.map(center),orgSockets:[...svg.querySelectorAll('.org-socket-node')].map(center),geoEnds:[...geo.querySelectorAll(':scope>span')].map(center),
+      rail:getComputedStyle(document.querySelector('#burym-family .family-branches')).borderLeftWidth,stubs:fields.map(e=>getComputedStyle(e,'::before').display),branches:fields.map(e=>getComputedStyle(e,'::after').borderTopWidth),geoRail:getComputedStyle(geo).borderLeftWidth,
+      fanSockets:[...fan.querySelectorAll('rect')].map(e=>(center(e)-fr.left)/fr.width)};
+   });
+   if(width>1000){
+    assert.notEqual(wire.orgDisplay,'none');
+    for(let i=0;i<4;i++){assert.ok(Math.abs(wire.fields[i]-wire.orgSockets[i])<3,JSON.stringify({f,width,wire}));assert.ok(Math.abs(wire.fields[i]-wire.geoEnds[i])<=1,JSON.stringify({f,width,wire}));}
+   }else{
+    assert.equal(wire.orgDisplay,'none');assert.equal(wire.rail,'2px');assert.equal(wire.geoRail,'2px');assert(wire.stubs.every(x=>x==='block'));assert.equal(wire.branches[0],'2px');assert.equal(wire.branches[2],'2px');
    }
+   wire.fanSockets.forEach((v,i)=>assert.ok(Math.abs(v-[1/6,.5,5/6][i])<.004,JSON.stringify({f,width,wire})));
+   if(f==='index.html'){
+    for(const [id,label] of [['organization','burym-hub'],['hydrogeo','geo-hub'],['sfera-enterprise','sfera-hub'],['sfera-dokshablon','sfera-children']]){
+     await page.locator('#'+id).evaluate(e=>window.scrollTo(0,window.scrollY+e.getBoundingClientRect().top-85));
+     await page.screenshot({path:path.join(output,label+'-'+width+'.png')});
+    }
+   }
+
    const ids=results.flatMap(fam=>fam.cards.map(c=>c.id));
-   for(const id of ids){
+   for(const id of (process.env.CARD_QA_GEOMETRY_ONLY?[]:ids)){
     const c=page.locator('#'+id),expectedDownloads=await c.locator('.tile-actions .download').count();
     await c.locator(':scope > section > .card-permalink').click();
     const modal=page.locator('.card-share-dialog');assert(await modal.isVisible(),id);assert.equal(await modal.getAttribute('data-product'),id);
@@ -72,9 +94,9 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
     if(id==='sfera-dokshablon')assert(await modal.locator('.modal-card-extras .downloads').isVisible());
     await modal.locator('.card-share-close').click();assert(!(await modal.isVisible()));modalCount++;
    }
-   console.log('PASS '+f+' '+width+'px: '+results.map(g=>g.family+' '+g.cards.length+' cards '+g.cards[0].w.toFixed(1)+'x'+g.cards[0].h.toFixed(1)).join('; ')+'; equal style/bottom; 20 modals');layoutCount++;
+   console.log('PASS '+f+' '+width+'px: '+results.map(g=>g.family+' '+g.cards.length+' cards '+g.cards[0].w.toFixed(1)+'x'+g.cards[0].h.toFixed(1)).join('; ')+'; equal style/bottom; '+(process.env.CARD_QA_GEOMETRY_ONLY?'geometry only':'20 modals'));layoutCount++;
   }
   await context.close();assert.deepEqual(errors,[]);
  }
- console.log('PASS '+layoutCount+'/15 layouts with twenty real cards each; '+modalCount+'/300 modal opens; contrast >=4.5; no overflow/page errors/live requests.');
+ console.log('PASS '+layoutCount+'/15 layouts with twenty real cards each; '+(process.env.CARD_QA_GEOMETRY_ONLY?'geometry-only (modal tests skipped)':modalCount+'/300 modal opens')+'; contrast >=4.5; no overflow/page errors/live requests.');
 }finally{await browser?.close()}})().catch(e=>{console.error(e);process.exitCode=1});
