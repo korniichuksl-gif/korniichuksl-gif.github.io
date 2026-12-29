@@ -1,0 +1,42 @@
+/* Decorative galaxy for the five catalog pages only. Existing catalog motion switch is authoritative. */
+body.catalog-galaxy-active{isolation:isolate;background:#071525}
+.catalog-galaxy{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;contain:strict;background:
+  radial-gradient(ellipse at 12% 16%,rgba(38,112,149,.22),transparent 45%),
+  radial-gradient(ellipse at 91% 78%,rgba(73,76,142,.21),transparent 48%),
+  radial-gradient(ellipse at 53% 4%,rgba(23,76,99,.12),transparent 58%),
+  linear-gradient(150deg,#071827,#091e2b 52%,#071426)}
+.catalog-galaxy .galaxy-stars{position:absolute;inset:0;overflow:hidden}
+.catalog-galaxy .galaxy-star{position:absolute;left:var(--x);top:var(--y);width:var(--dot);height:var(--dot);border-radius:50%;background:#bfe6f9;opacity:var(--glow);box-shadow:0 0 5px rgba(163,216,251,.45)}
+.catalog-galaxy .galaxy-star:nth-child(11n){background:#b9c9fc;box-shadow:0 0 7px rgba(191,199,251,.5)}
+.catalog-galaxy .galaxy-rail{position:absolute;top:0;bottom:0;width:clamp(82px,calc((100vw - 1160px)/2),360px);overflow:visible}
+.catalog-galaxy .galaxy-rail-left{left:0}
+.catalog-galaxy .galaxy-rail-right{right:0}
+.catalog-galaxy .galaxy-rail::before,.catalog-galaxy .galaxy-rail::after{content:"";position:absolute;pointer-events:none;border:1px solid rgba(125,183,215,.18);border-radius:50%;box-shadow:0 0 11px rgba(93,163,195,.04)}
+.catalog-galaxy .galaxy-rail::before{top:9%;left:15%;width:70%;height:82%}
+.catalog-galaxy .galaxy-rail::after{top:16%;left:26%;width:48%;height:68%;transform:rotate(9deg);border-color:rgba(138,147,207,.09)}
+.catalog-galaxy .galaxy-rail-right::after{transform:rotate(-9deg)}
+.catalog-galaxy .galaxy-orbit-icon{position:absolute;left:var(--fallback-x);top:var(--fallback-y);width:clamp(36px,4.2vw,64px);height:clamp(36px,4.2vw,64px);object-fit:contain;transform:translate(-50%,-50%);border-radius:50%!important;mask-image:radial-gradient(circle,#000 57%,transparent 74%);mix-blend-mode:screen;filter:drop-shadow(0 0 5px rgba(92,197,239,.38));opacity:.48}
+@supports(offset-path:ellipse(35% 41% at 50% 50%)){
+  .catalog-galaxy .galaxy-orbit-icon{top:0;left:0;transform:none;offset-path:ellipse(35% 41% at 50% 50%);offset-anchor:center;offset-rotate:0deg;offset-distance:0%;animation:catalog-galaxy-orbit var(--duration,90s) linear infinite;animation-delay:var(--delay,-30s)}
+  .catalog-galaxy .galaxy-rail-right .galaxy-orbit-icon{animation-direction:reverse}
+}
+@keyframes catalog-galaxy-orbit{from{offset-distance:0%}to{offset-distance:100%}}
+/* Respect OS motion preference until the explicit catalog selector is set. */
+@media(prefers-reduced-motion:reduce){html:not([data-catalog-motion=on]) .catalog-galaxy .galaxy-orbit-icon{animation-play-state:paused}}
+html[data-catalog-motion=off] .catalog-galaxy .galaxy-orbit-icon{animation-play-state:paused}
+/* The snow is foreground seasonal decoration; the galaxy remains in the back. */
+body:has(.holiday-snow) .catalog-galaxy .galaxy-orbit-icon{opacity:.33}
+body:has(.holiday-snow) .catalog-galaxy .galaxy-rail::before{border-color:rgba(125,183,215,.11)}
+@media(max-width:1160px){
+  .catalog-galaxy .galaxy-orbit-icon{width:42px;height:42px;opacity:.24}
+  .catalog-galaxy .galaxy-rail::before,.catalog-galaxy .galaxy-rail::after{opacity:.7}
+  body:has(.holiday-snow) .catalog-galaxy .galaxy-orbit-icon{opacity:.17}
+}
+@media(max-width:620px){
+  .catalog-galaxy .galaxy-rail{width:58px}
+  .catalog-galaxy .galaxy-orbit-icon{width:28px;height:28px;opacity:.16}
+  .catalog-galaxy .galaxy-orbit-icon.galaxy-secondary{display:none}
+  .catalog-galaxy .galaxy-star:nth-child(2n){display:none}
+  .catalog-galaxy .galaxy-rail::before,.catalog-galaxy .galaxy-rail::after{opacity:.5}
+  body:has(.holiday-snow) .catalog-galaxy .galaxy-orbit-icon{opacity:.11}
+}
