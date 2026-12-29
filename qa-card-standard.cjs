@@ -76,6 +76,12 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
     assert.equal(wire.orgDisplay,'none');assert.equal(wire.rail,'2px');assert.equal(wire.geoRail,'2px');assert(wire.stubs.every(x=>x==='block'));assert.equal(wire.branches[0],'2px');assert.equal(wire.branches[2],'2px');
    }
    wire.fanSockets.forEach((v,i)=>assert.ok(Math.abs(v-[1/6,.5,5/6][i])<.004,JSON.stringify({f,width,wire})));
+   const detached=await page.evaluate(()=>{
+    const cable=document.querySelector('#sfera-family>.sfera-detached-cable'),p=cable?.querySelector('path'),hub=document.querySelector('#sfera-enterprise').getBoundingClientRect(),doc=document.querySelector('#sfera-dokshablon').getBoundingClientRect();
+    if(!p)return null;const matrix=p.getScreenCTM(),tip=p.getPointAtLength(0).matrixTransform(matrix),end=p.getPointAtLength(p.getTotalLength()).matrixTransform(matrix);
+    return {count:cable.childElementCount,aria:cable.getAttribute('aria-hidden'),pointer:getComputedStyle(cable).pointerEvents,stroke:getComputedStyle(p).stroke,animation:getComputedStyle(p).animationName,gap:tip.y-hub.bottom,endGap:end.y-doc.top,tipInside:tip.x>=hub.left&&tip.x<=hub.right,endInside:end.x>=doc.left&&end.x<=doc.right};
+   });
+   assert(detached&&detached.count===1&&detached.aria==='true'&&detached.pointer==='none'&&detached.stroke==='rgb(140, 165, 172)'&&detached.animation==='none'&&detached.gap>=20&&detached.gap<=27&&Math.abs(detached.endGap)<=2&&detached.tipInside&&detached.endInside,JSON.stringify({f,width,detached}));
    if(f==='index.html'){
     for(const [id,label] of [['organization','burym-hub'],['hydrogeo','geo-hub'],['sfera-enterprise','sfera-hub'],['sfera-dokshablon','sfera-children']]){
      await page.locator('#'+id).evaluate(e=>window.scrollTo(0,window.scrollY+e.getBoundingClientRect().top-85));

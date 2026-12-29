@@ -27,6 +27,21 @@ if(fullCards.length){
  document.body.classList.add('catalog-card-standard');
  const panels=[...document.querySelectorAll('.family-panel')].filter(p=>p.querySelector('article.card-modal-ready'));
  let pending=false;
+
+ function layoutDetachedCable(){
+  const panel=document.getElementById('sfera-family'),hub=document.getElementById('sfera-enterprise'),docs=document.getElementById('sfera-dokshablon');
+  if(!panel||!hub||!docs)return;
+  let cable=panel.querySelector(':scope>.sfera-detached-cable');
+  const ns='http://www.w3.org/2000/svg';
+  if(!cable){cable=document.createElementNS(ns,'svg');cable.classList.add('sfera-detached-cable');cable.setAttribute('aria-hidden','true');cable.append(document.createElementNS(ns,'path'));panel.append(cable)}
+  const pr=panel.getBoundingClientRect(),hr=hub.getBoundingClientRect(),dr=docs.getBoundingClientRect(),top=hr.bottom+23,bottom=dr.top+1,height=Math.max(0,bottom-top);
+  if(height<12){cable.style.display='none';return}
+  const rail=Math.max(pr.left+5,Math.min(hr.left,dr.left)-10),left=rail-3,tip=hr.left+10-left,end=dr.left+35-left,width=Math.max(tip,end)+4;
+  cable.style.display='block';cable.style.left=(left-pr.left-panel.clientLeft)+'px';cable.style.top=(top-pr.top-panel.clientTop)+'px';cable.style.width=width+'px';cable.style.height=height+'px';
+  cable.setAttribute('viewBox','0 0 '+width+' '+height);cable.setAttribute('preserveAspectRatio','none');
+  cable.firstElementChild.setAttribute('d','M'+tip+' 1 C'+tip+' 9 3 9 3 20 V'+(height-28)+' Q3 '+(height-11)+' '+end+' '+height);
+ }
+
  function uniformFamilyCards(){
   pending=false;
   for(const p of panels){
@@ -37,6 +52,7 @@ if(fullCards.length){
    p.style.setProperty('--catalog-status-height',maxSize('.tile-status')+'px');
    p.style.setProperty('--catalog-card-height',Math.ceil(Math.max(...cards.map(c=>c.getBoundingClientRect().height)))+'px');
   }
+  layoutDetachedCable();
  }
  function scheduleCardLayout(){if(!pending){pending=true;requestAnimationFrame(uniformFamilyCards)}}
  uniformFamilyCards();window.addEventListener('resize',scheduleCardLayout);document.fonts?.ready.then(scheduleCardLayout);

@@ -114,3 +114,7 @@ body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready
 body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready>section>.tile-brief{background:#123740!important;border-color:#5a9c98!important}
 body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready>section>.tile-status{color:#b6ffd7!important}
 body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready .tile-header .tile-icon{filter:brightness(1.12) drop-shadow(0 0 6px rgba(121,255,205,.42))}
+
+/* Released DokShablon has a visible but unconnected cable; never a live socket or spark. */
+body.catalog-card-standard #sfera-family .sfera-detached-cable{position:absolute;z-index:1;pointer-events:none;overflow:visible}
+body.catalog-card-standard #sfera-family .sfera-detached-cable path{fill:none;stroke:#8ca5ac;stroke-width:2.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
