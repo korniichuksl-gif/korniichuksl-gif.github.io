@@ -15,6 +15,7 @@ function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className
 const movable=[];
 
 const fullCards=[];
+const releaseFrames=[];
 for(const card of document.querySelectorAll('article[data-card-id]')){
  const section=card.querySelector(':scope > section'),more=section?.querySelector(':scope > .tile-more');if(!more)continue;
  const briefs=[...section.querySelectorAll(':scope > .tile-brief')];briefs.slice(1).forEach(x=>x.classList.add('catalog-secondary-summary'));
@@ -22,6 +23,11 @@ for(const card of document.querySelectorAll('article[data-card-id]')){
  let action=section.querySelector('.card-permalink');
  if(!action){action=el('button','card-permalink',t.open);action.type='button';action.setAttribute('data-preview-only','')}
  section.append(action);card.classList.add('card-modal-ready');fullCards.push(card);
+ if(['burym','sfera'].includes(card.dataset.series)&&section.querySelector('.tile-actions .download[href]')){
+  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.classList.add('release-frame');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('preserveAspectRatio','none');
+  for(const cls of ['release-frame-border','release-frame-sparks']){const rect=document.createElementNS(ns,'rect');rect.setAttribute('class',cls);rect.setAttribute('pathLength','100');svg.append(rect)}
+  card.classList.add('release-frame-ready');card.append(svg);releaseFrames.push({card,svg});
+ }
 }
 if(fullCards.length){
  document.body.classList.add('catalog-card-standard');
@@ -53,6 +59,8 @@ if(fullCards.length){
    p.style.setProperty('--catalog-card-height',Math.ceil(Math.max(...cards.map(c=>c.getBoundingClientRect().height)))+'px');
   }
   layoutDetachedCable();
+  for(const {card,svg} of releaseFrames){const w=card.clientWidth,h=card.clientHeight;if(w<10||h<10)continue;svg.setAttribute('viewBox','0 0 '+w+' '+h);for(const rect of svg.children){rect.setAttribute('x','2');rect.setAttribute('y','2');rect.setAttribute('width',w-4);rect.setAttribute('height',h-4);rect.setAttribute('rx','15');rect.setAttribute('ry','15')}}
+
  }
  function scheduleCardLayout(){if(!pending){pending=true;requestAnimationFrame(uniformFamilyCards)}}
  uniformFamilyCards();window.addEventListener('resize',scheduleCardLayout);document.fonts?.ready.then(scheduleCardLayout);

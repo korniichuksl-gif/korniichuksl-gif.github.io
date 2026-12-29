@@ -118,3 +118,15 @@ body.catalog-card-standard #sfera-family article.sfera-released.card-modal-ready
 /* Released DokShablon has a visible but unconnected cable; never a live socket or spark. */
 body.catalog-card-standard #sfera-family .sfera-detached-cable{position:absolute;z-index:1;pointer-events:none;overflow:visible}
 body.catalog-card-standard #sfera-family .sfera-detached-cable path{fill:none;stroke:#8ca5ac;stroke-width:2.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+
+/* Released product outline: status decoration, not evidence of a network connection. */
+body.catalog-card-standard .family-panel article.release-frame-ready{position:relative;--release-frame-color:#218dff;--release-spark-color:#8ceeff}
+body.catalog-card-standard .family-panel article.release-frame-ready[data-series=sfera]{--release-frame-color:#35f18b;--release-spark-color:#d2ffb8}
+body.catalog-card-standard .family-panel article.release-frame-ready>.release-frame{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:3;display:block}
+.release-frame rect{fill:none;vector-effect:non-scaling-stroke}
+.release-frame-border{stroke:var(--release-frame-color);stroke-width:3;filter:drop-shadow(0 0 4px var(--release-frame-color))}
+.release-frame-sparks{stroke:var(--release-spark-color);stroke-width:3.6;stroke-linecap:round;stroke-dasharray:.48 49.52;stroke-dashoffset:0;filter:drop-shadow(0 0 5px var(--release-spark-color));animation:release-frame-run 8s linear infinite}
+@keyframes release-frame-run{to{stroke-dashoffset:-100}}
+@media(prefers-reduced-motion:reduce){.release-frame-sparks{animation:none}}
+html[data-catalog-motion=off] .release-frame-sparks{animation:none}
+html[data-catalog-motion=on] .release-frame-sparks{animation:release-frame-run 8s linear infinite}
