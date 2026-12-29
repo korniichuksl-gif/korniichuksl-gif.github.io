@@ -1,4 +1,5 @@
 (()=>{'use strict';
+if(document.querySelector('.card-share-dialog'))return;
 const dict={
  uk:{close:'Закрити',copy:'Копіювати адресу',copied:'Адресу скопійовано',share:'Поділитися',open:'Відкрити картку',label:'Посилання на застосунок'},
  pl:{close:'Zamknij',copy:'Kopiuj adres',copied:'Skopiowano adres',share:'Udostępnij',open:'Otwórz kartę',label:'Link do aplikacji'},
