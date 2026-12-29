@@ -23,7 +23,7 @@ for(const card of document.querySelectorAll('article[data-card-id]')){
  let action=section.querySelector('.card-permalink');
  if(!action){action=el('button','card-permalink',t.open);action.type='button';action.setAttribute('data-preview-only','')}
  section.append(action);card.classList.add('card-modal-ready');fullCards.push(card);
- if(['burym','sfera'].includes(card.dataset.series)&&section.querySelector('.tile-actions .download[href]')){
+ if(['burym','sfera','other'].includes(card.dataset.series)&&section.querySelector('.tile-actions .download[href]')){
   const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.classList.add('release-frame');svg.setAttribute('aria-hidden','true');svg.setAttribute('focusable','false');svg.setAttribute('preserveAspectRatio','none');
   for(const cls of ['release-frame-border','release-frame-sparks']){const rect=document.createElementNS(ns,'rect');rect.setAttribute('class',cls);rect.setAttribute('pathLength','100');svg.append(rect)}
   card.classList.add('release-frame-ready');card.append(svg);releaseFrames.push({card,svg});
