@@ -41,6 +41,30 @@
           "buildCode": 15
         }
       ]
+    },
+    {
+      "enabled": true,
+      "date": "2026-12-29",
+      "targets": [
+        {
+          "productId": "BR-003",
+          "buildCode": 1,
+          "channel": "github"
+        }
+      ],
+      "cardId": "well"
+    },
+    {
+      "enabled": true,
+      "date": "2026-12-29",
+      "targets": [
+        {
+          "productId": "BR-006",
+          "buildCode": 1,
+          "channel": "github"
+        }
+      ],
+      "cardId": "bore"
     }
   ]
 }
