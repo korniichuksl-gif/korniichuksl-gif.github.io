@@ -1,0 +1,72 @@
+/* One readable catalog-card template, with equal family geometry. The complete card remains in the dialog. */
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready{
+  display:flex!important;flex-direction:column!important;grid-row:auto!important;grid-column:auto!important;align-self:stretch;justify-self:stretch;
+  width:100%!important;max-width:none;min-width:0;min-height:var(--catalog-card-height,0px);
+  box-sizing:border-box;margin:0!important;opacity:1!important;border:1px solid #5a8995!important;border-radius:16px!important;background:#15343e!important;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section{
+  display:flex!important;flex:1 1 auto;flex-direction:column!important;grid-row:auto!important;gap:9px!important;
+  box-sizing:border-box;min-width:0;min-height:0!important;max-width:100%;padding:16px!important;margin:0!important;border:0!important;border-radius:15px!important;
+  color:#edf8ff;background:#15343e!important;box-shadow:none!important;overflow:visible;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.tile-header{
+  display:flex;flex:0 0 auto;align-items:center;gap:10px;min-height:var(--catalog-header-height,62px)!important;margin:0;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready .tile-header h2{
+  font:700 1.04rem/1.3 system-ui,sans-serif!important;margin:0!important;min-width:0;max-width:100%;color:#edf8ff!important;
+  overflow-wrap:anywhere!important;word-break:normal;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready .tile-header .tile-icon,
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready .tile-header .sfera-planned-icon{
+  width:56px!important;height:56px!important;flex:0 0 56px!important;object-fit:contain;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.tile-status{
+  display:flex;flex:0 0 auto;align-items:center;min-height:var(--catalog-status-height,24px);margin:0;
+  color:#ffca85!important;font:700 .86rem/1.4 system-ui,sans-serif!important;overflow-wrap:anywhere;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready.sfera-planned>section>.tile-status,
+body.catalog-card-standard .family-panel article#hydrogeo.card-modal-ready>section>.tile-status{color:#b8d3da!important}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.tile-brief{
+  flex:1 1 auto;min-height:0!important;min-width:0;max-width:100%;box-sizing:border-box;
+  padding:10px!important;margin:0!important;border:1px solid #3f6470!important;border-radius:9px!important;
+  background:#102b36!important;color:#d8eff2!important;font:400 .88rem/1.55 system-ui,sans-serif!important;
+  overflow-wrap:anywhere!important;white-space:normal;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.tile-brief p{color:inherit!important;font:inherit!important}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.card-permalink{
+  display:flex!important;flex:0 0 auto;align-items:center;justify-content:center;box-sizing:border-box;text-align:center;
+  width:100%;min-height:48px;margin:auto 0 0;padding:8px 10px;border:1px solid #80b7c8;border-radius:9px;
+  background:#205468;color:#f1fbff!important;font:700 .92rem/1.3 system-ui,sans-serif!important;
+  cursor:pointer;text-decoration:none;white-space:normal;overflow-wrap:anywhere;
+}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.card-permalink:hover,
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>.card-permalink:focus-visible{background:#2a6879;color:#fff!important}
+body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section>:is(.tile-actions,.install-confirm,.downloads,.tv-module,.sfera-unavailable,.catalog-secondary-summary){display:none!important}
+/* Maintain the graph while the hub in each series takes the same width as a sibling card. */
+body.catalog-card-standard #sfera-family .sfera-grid,
+body.catalog-card-standard #sfera-family .sfera-branch:first-of-type .sfera-grid{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;align-items:stretch;gap:14px}
+body.catalog-card-standard #sfera-family .sfera-released{grid-column:auto;justify-self:stretch;width:100%}
+body.catalog-card-standard #burym-family .family-branches{align-items:stretch;grid-auto-rows:1fr}
+body.catalog-card-standard #burym-family>.family-hub,
+body.catalog-card-standard #sfera-family>.family-hub{width:var(--catalog-hub-width,min(100%,490px))}
+body.catalog-card-standard #burym-family .geo-integration-node{width:var(--catalog-hub-width,min(100%,490px))}
+body.catalog-card-standard #burym-family .geo-integration-node>.family-hub{width:100%}
+@media(max-width:1100px){
+  body.catalog-card-standard #sfera-family .sfera-grid,
+  body.catalog-card-standard #sfera-family .sfera-branch:first-of-type .sfera-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+  body.catalog-card-standard #sfera-family .sfera-grid,
+  body.catalog-card-standard #sfera-family .sfera-branch:first-of-type .sfera-grid{grid-template-columns:minmax(0,1fr)}
+  body.catalog-card-standard .family-panel article[data-card-id].card-modal-ready>section{padding:14px!important}
+}
+/* Full dialog contains the original details, contacts, release links, status and installation information. */
+.card-share-dialog .modal-card-status{display:block;font:700 .9rem/1.4 system-ui;color:#ffca85;margin:10px 0}
+.card-share-dialog .modal-card-status.planned{color:#b8d3da}
+.card-share-dialog .modal-card-extras{margin:12px 0}
+.card-share-dialog .modal-card-extras>:is(.install-confirm,.downloads,.tv-module,.sfera-unavailable){display:block;margin:8px 0;color:#d8eff2;font-size:.9rem;line-height:1.5;overflow-wrap:anywhere}
+.card-share-dialog .modal-card-extras>.sfera-unavailable{padding:10px;border:1px dashed #76958f;border-radius:9px;background:#17343b}
+.card-share-dialog header .sfera-planned-icon{display:grid;place-items:center;position:relative;width:66px;height:66px;flex:none}
+.card-share-dialog header .sfera-planned-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.card-share-dialog header .sfera-planned-icon svg{position:relative;width:38px;height:38px;stroke:#e4f8f5;stroke-width:1.6;fill:#19454b80;stroke-linecap:round;stroke-linejoin:round}
+.card-share-dialog header svg.tile-icon{width:66px;height:66px;flex:none}
