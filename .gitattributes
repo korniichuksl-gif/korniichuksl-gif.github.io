@@ -1,0 +1,2 @@
+# Preserve the signed OTA manifest byte-for-byte across Git and Pages.
+updates/sfera-docshablon-v1.json -text
