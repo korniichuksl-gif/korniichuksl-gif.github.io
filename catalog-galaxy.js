@@ -20,7 +20,7 @@
   galaxy.append(stars);
   const rails=[
     {side:'left',products:['organization','abyssinka','typova','well'],duration:88},
-    {side:'right',products:['sfera-dokshablon','useranenji','bore'],duration:106}
+    {side:'right',products:['sfera-enterprise','sfera-dokshablon','useranenji','bore'],duration:106}
   ];
   for(const {side,products,duration}of rails){
     const rail=document.createElement('div');

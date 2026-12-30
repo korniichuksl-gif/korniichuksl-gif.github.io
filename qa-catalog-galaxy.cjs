@@ -2,7 +2,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const {chromium}=require(process.env.PLAYWRIGHT_CORE||'playwright-core');
 const root=__dirname,output=process.env.GALAXY_QA_OUTPUT;
 const origin='https://korniichuksl-gif.github.io',langs=['index.html','apps-pl.html','apps-en.html','apps-ru.html','apps-be.html'];
-const expected=['organization','abyssinka','typova','well','sfera-dokshablon','useranenji','bore'];
+const expected=['organization','abyssinka','typova','well','sfera-enterprise','sfera-dokshablon','useranenji','bore'];
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript','.svg':'image/svg+xml','.png':'image/png','.json':'application/json'};
 const eq=(a,b)=>assert.deepEqual(a,b);
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -39,7 +39,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
    assert.equal(await page.locator('.catalog-galaxy').evaluate(e=>getComputedStyle(e).pointerEvents),'none');
    assert.equal(await page.locator('.catalog-galaxy').evaluate(e=>getComputedStyle(e).zIndex),'-1');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   assert.equal(await page.locator('a.card-permalink').count(),7);
+   assert.equal(await page.locator('a.card-permalink').count(),8);
    const motion=page.locator('.catalog-motion-toggle');
    const state=()=>page.locator('html').getAttribute('data-catalog-motion');
    assert.equal(await state(),'off');
@@ -61,7 +61,7 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
    await modal.locator('.card-share-close').click();assert(!(await modal.isVisible()));
    await motion.click();assert.equal(await state(),'off');assert.equal(await readPlay(),'paused');
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-   console.log('PASS '+f+' '+width+'px: 7 icons, static/reduced, animated, frozen, modal+comments intact');runs++;
+   console.log('PASS '+f+' '+width+'px: 8 icons, static/reduced, animated, frozen, modal+comments intact');runs++;
   }
   await context.close();assert.deepEqual(errors,[]);
  }

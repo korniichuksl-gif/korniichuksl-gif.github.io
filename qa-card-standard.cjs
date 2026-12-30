@@ -52,7 +52,7 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
      }
      assert.ok(Math.abs(c.bottom-first.bottom)<=1.1,JSON.stringify({f,width,bottom:[first.id,first.bottom,c.id,c.bottom]}));
      assert.ok(Math.abs(c.buttonH-first.buttonH)<=1.1,JSON.stringify({f,width,buttonH:[first.id,first.buttonH,c.id,c.buttonH]}));
-     assert.equal(c.buttonText,first.buttonText);assert.equal(c.font,first.font);assert.equal(c.buttonFont,first.buttonFont);const standard=fam.cards.find(x=>x.id!=='sfera-dokshablon')||first;if(c.id==='sfera-dokshablon'){assert.notEqual(c.cardbg,standard.cardbg);assert.notEqual(c.briefbg,standard.briefbg)}else{assert.equal(c.cardbg,standard.cardbg);assert.equal(c.briefbg,standard.briefbg)}assert.equal(c.buttonbg,first.buttonbg);
+     assert.equal(c.buttonText,first.buttonText);assert.equal(c.font,first.font);assert.equal(c.buttonFont,first.buttonFont);const activeSfera=['sfera-enterprise','sfera-dokshablon'];const standard=fam.cards.find(x=>!activeSfera.includes(x.id))||first;if(activeSfera.includes(c.id)){assert.notEqual(c.cardbg,standard.cardbg);assert.notEqual(c.briefbg,standard.briefbg)}else{assert.equal(c.cardbg,standard.cardbg);assert.equal(c.briefbg,standard.briefbg)}assert.equal(c.buttonbg,first.buttonbg);
      assert.equal(c.opacity,'1');assert.equal(c.buttonLast,true);assert.equal(c.hiddenDetails,true);
      assert.ok(c.contrast.every(v=>v>=4.5),JSON.stringify({f,width,id:c.id,contrast:c.contrast}));
      assert.ok(c.scrollWidth<=c.clientWidth+1&&c.titleScroll<=c.titleWidth+1&&c.briefScroll<=c.briefWidth+1,JSON.stringify({f,width,overflow:c}));
@@ -96,7 +96,7 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
     const modal=page.locator('.card-share-dialog');assert(await modal.isVisible(),id);assert.equal(await modal.getAttribute('data-product'),id);
     assert(await modal.locator('.tile-more').isVisible(),id);assert(await modal.locator('.modal-card-status').isVisible(),id);
     if(expectedDownloads)assert.equal(await modal.locator(':scope > .download').count(),expectedDownloads,id);
-    assert(await modal.locator('.guest-comments,.sfera-comments').first().isVisible(),id);
+    if(id==='sfera-enterprise'){assert.equal(await modal.locator('.guest-comments textarea').count(),0);assert(await modal.locator('.feedback-unavailable').isVisible(),id)}else assert(await modal.locator('.guest-comments,.sfera-comments').first().isVisible(),id);
     if(id==='sfera-dokshablon')assert(await modal.locator('.modal-card-extras .downloads').isVisible());
     await modal.locator('.card-share-close').click();assert(!(await modal.isVisible()));modalCount++;
    }
