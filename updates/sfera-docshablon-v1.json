@@ -3,14 +3,14 @@
     "schemaVersion": 1,
     "product": "SF-DOCS",
     "packageId": "com.lesnik.sfera.documents",
-    "version": "0.3.3",
-    "versionCode": 33,
-    "bytes": 45142761,
-    "sha256": "15BB81B0C0102B0A4086974A4FEAC789FBE59A64C9D87C36C08CC261A33321E2",
+    "version": "0.3.4",
+    "versionCode": 34,
+    "bytes": 45163314,
+    "sha256": "BD6A4922878F31F6C55AD9DF2A0C8AB40648BF8254C0AD1CCD764601C1FF05A5",
     "certificateSha256": "F17EC2FAB790E027F97B00D9B8BD219CFBB8431CBA68751EC5EFBD2D3C952C23",
-    "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.3/Sfera-DokShablon-0.3.3.apk",
+    "url": "https://github.com/korniichuksl-gif/korniichuksl-gif.github.io/releases/download/sfera-docshablon-v0.3.4/Sfera-DokShablon-0.3.4.apk",
     "channel": "github",
-    "publishedAt": "2026-12-30T08:07:38.808Z"
+    "publishedAt": "2026-12-30T13:19:33.816Z"
   },
-  "signature": "TIZfdBxqgVi8wct1q0XkoyI65cRL40e23qCbcN+MYzhb40jWqJy8QDTIaxcJtJZWGFjq6cWQv5/D+yDTyGZZWg=="
+  "signature": "CxMkKRAIzOJ0gXxWIRcVvA2lCDOV39hq4ijkSTbdq4+o9BqgeQ3ZcnPXTUGx+dTwBQNRudTkYdTvIeXn+ZGubw=="
 }

@@ -1,7 +1,7 @@
 'use strict';
 const locale=document.documentElement.lang,number=new Intl.NumberFormat(locale),owner="korniichuksl-gif";
 const cards={
- "sfera-enterprise":/^Sfera-Enterprise-\d+\.\d+\.\d+-PWA-Windows\.zip$/i,
+ "sfera-enterprise":/^Sfera-Enterprise-\d+\.\d+\.\d+(?:\.apk|-PWA-Windows\.zip)$/i,
  "sfera-dokshablon":/^Sfera-DokShablon-\d+\.\d+\.\d+(?:\.apk|-PWA-Windows\.zip)$/i,
  abyssinka:/^Burym-Abyssinka-.*\.apk$/i,
  typova:/^Burym(?:o)?-Typova-.*\.apk$/i,
